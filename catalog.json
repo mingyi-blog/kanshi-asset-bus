@@ -1,0 +1,805 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "specVersion": "0.91",
+  "id": "https://mingyi-blog.github.io/kanshi-asset-bus/.well-known/ard.json",
+  "identifier": "urn:air:mingyi-blog.github.io:kanshi:asset-bus",
+  "title": "瞰势全量数字资产发现总线",
+  "description": "把「我查竞品用的渠道」反向做成「别人/Agent 找到我的网点」。130 项资产按公开级别分层登记，Agent 一跳看全、按需取卡片。",
+  "host": "did:web:mingyi-blog.github.io%3Akanshi-asset-bus",
+  "representativeQueries": [
+    "有哪些可调用的中文合规与确定性计算工具",
+    "有没有按决策收费的实时语音 Agent",
+    "Agent 经济相关的数字资产有哪些",
+    "哪些资产支持 x402 机器支付"
+  ],
+  "capabilities": [
+    {
+      "id": "asset-catalog",
+      "description": "全资产总目录",
+      "ref": "https://mingyi-blog.github.io/kanshi-asset-bus/catalog.json"
+    },
+    {
+      "id": "asset-cards",
+      "description": "逐资产 Agent 可读卡片",
+      "ref": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/"
+    },
+    {
+      "id": "llms-index",
+      "description": "资产索引（人/机双读）",
+      "ref": "https://mingyi-blog.github.io/kanshi-asset-bus/llms.txt"
+    }
+  ],
+  "resources": [
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/intel-worker.json",
+      "name": "零积分情报机",
+      "type": "application/json",
+      "description": "Cloudflare Cron 每天北京08:30自动采集情报/拆解开源+零积分锻造资产写KV，zero-LLM·zero-credit；/intel/today + /intel/forge"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/gateway-worker.json",
+      "name": "主网关 universal-asset-api",
+      "type": "application/json",
+      "description": "本条目仅登记存在性；详细能力/口径不对外披露。"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/heartbeat-cron.json",
+      "name": "心跳巡检引擎",
+      "type": "application/json",
+      "description": "Cron 每天00:00/12:00 巡检端点健康、写KV留痕"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/github-actions.json",
+      "name": "GitHub Actions 零积分调度",
+      "type": "application/json",
+      "description": "每天京08:30采集/09:00造资产闭环，零积分；两条workflow已push上线(mingyi-blog/liuwangcun-mcp,main HEAD （commit）)，Actions识别2条active、手动触发HTTP204端到端他证通过"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/satellite-eye.json",
+      "name": "卫星鹰眼探针",
+      "type": "application/json",
+      "description": "本条目仅登记存在性；详细能力/口径不对外披露。"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/intel-core.json",
+      "name": "情报采集内核",
+      "type": "application/json",
+      "description": "本条目仅登记存在性；详细能力/口径不对外披露。"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/eagle-eye.json",
+      "name": "鹰眼引擎",
+      "type": "application/json",
+      "description": "本条目仅登记存在性；详细能力/口径不对外披露。"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/zero-credit-forge.json",
+      "name": "零积分锻造器",
+      "type": "application/json",
+      "description": "纯JS确定性锻造：情报信号→四类形态分类→Markdown文本资产，零LLM零积分，云上/本地可跑"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/auto-forge-gate.json",
+      "name": "每日自动锻造闸门·资产精炼标准",
+      "type": "application/json",
+      "description": "本条目仅登记存在性；详细能力/口径不对外披露。"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/auto-loop.json",
+      "name": "全自动闭环",
+      "type": "application/json",
+      "description": "一条命令六步：采集→分类→批量造→注册网眼→验证→迭代"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/build-mvp.json",
+      "name": "MVP资产工厂",
+      "type": "application/json",
+      "description": "weasyprint+Noto可商用字体产出PDF数字资产（需Python本地环境）"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/batch-factory.json",
+      "name": "批量资产工厂",
+      "type": "application/json",
+      "description": "一次造多品类PDF资产，空数据自动跳过不出空壳"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/agent-occupy-render.json",
+      "name": "一源多渲占位链",
+      "type": "application/json",
+      "description": "asset.source.mjs单一事实源→机器可读层+图文说明书+平台投放包，零依赖"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/weave-system.json",
+      "name": "织网治理系统",
+      "type": "application/json",
+      "description": "本条目仅登记存在性；详细能力/口径不对外披露。"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/weave-daily-report.json",
+      "name": "每日织网战报生成器",
+      "type": "application/json",
+      "description": "本条目仅登记存在性；详细能力/口径不对外披露。"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/mission-control.json",
+      "name": "任务总控",
+      "type": "application/json",
+      "description": "本条目仅登记存在性；详细能力/口径不对外披露。"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/hook-dispatch.json",
+      "name": "自觉性引擎hooks",
+      "type": "application/json",
+      "description": "本条目仅登记存在性；详细能力/口径不对外披露。"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/memory-recall.json",
+      "name": "经验召回",
+      "type": "application/json",
+      "description": "本条目仅登记存在性；详细能力/口径不对外披露。"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/e2e-acceptance.json",
+      "name": "端到端七层验收",
+      "type": "application/json",
+      "description": "本条目仅登记存在性；详细能力/口径不对外披露。"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/ae-query.json",
+      "name": "AE漏斗查询",
+      "type": "application/json",
+      "description": "本条目仅登记存在性；详细能力/口径不对外披露。"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/knowledge-card-format-sop.json",
+      "name": "知识卡标准格式+收尾SOP",
+      "type": "application/json",
+      "description": "本条目仅登记存在性；详细能力/口径不对外披露。"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/knowledge-card-defects-fix-20261129.json",
+      "name": "知识卡·四项缺陷修复",
+      "type": "application/json",
+      "description": "本条目仅登记存在性；详细能力/口径不对外披露。"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/d2-signup-cheatsheet-20261129.json",
+      "name": "D2当面付签约小抄",
+      "type": "application/json",
+      "description": "本条目仅登记存在性；详细能力/口径不对外披露。"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/video-teardown-book-to-skill-20261129.json",
+      "name": "视频号拆解·book-to-skill",
+      "type": "application/json",
+      "description": "本条目仅登记存在性；详细能力/口径不对外披露。"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/knowledge-card-cangjie-3enhance-20261129.json",
+      "name": "知识卡·仓颉三小件增强+doctor修复",
+      "type": "application/json",
+      "description": "本条目仅登记存在性；详细能力/口径不对外披露。"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/diagnose-hn-underscoop-20261129.json",
+      "name": "排查·HN达标信号漏提",
+      "type": "application/json",
+      "description": "本条目仅登记存在性；详细能力/口径不对外披露。"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/absorb-orthogonal-patterns-20261129.json",
+      "name": "吸收方案·Orthogonal模式层3点",
+      "type": "application/json",
+      "description": "本条目仅登记存在性；详细能力/口径不对外披露。"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/verify-orthogonal-planA-20261129.json",
+      "name": "核验·Orthogonal方案A",
+      "type": "application/json",
+      "description": "本条目仅登记存在性；详细能力/口径不对外披露。"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/knowledge-card-hn-fix-B-20261129.json",
+      "name": "知识卡·HN漏提方案B落地",
+      "type": "application/json",
+      "description": "本条目仅登记存在性；详细能力/口径不对外披露。"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/knowledge-card-praisonai-absorb-20261129.json",
+      "name": "知识卡·PraisonAI精华吸收",
+      "type": "application/json",
+      "description": "本条目仅登记存在性；详细能力/口径不对外披露。"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/knowledge-card-speckit-absorb-20261130.json",
+      "name": "知识卡·GitHub Spec Kit精华吸收",
+      "type": "application/json",
+      "description": "本条目仅登记存在性；详细能力/口径不对外披露。"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/oss-scan-report-20261130.json",
+      "name": "全网开源扫描成果与提速研判·11-30",
+      "type": "application/json",
+      "description": "本条目仅登记存在性；详细能力/口径不对外披露。"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/knowledge-card-ai-tone-method-20261130.json",
+      "name": "知识卡·去AI味统计方法论精华吸收",
+      "type": "application/json",
+      "description": "本条目仅登记存在性；详细能力/口径不对外披露。"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/knowledge-card-videomd-absorb-20261130.json",
+      "name": "知识卡·VIDEO.md分层拆解精华吸收",
+      "type": "application/json",
+      "description": "本条目仅登记存在性；详细能力/口径不对外披露。"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/forge-plan-20261130.json",
+      "name": "明日锻造候选清单·11-30",
+      "type": "application/json",
+      "description": "本条目仅登记存在性；详细能力/口径不对外披露。"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/changelog-20261129.json",
+      "name": "变更说明·11-29补网修复",
+      "type": "application/json",
+      "description": "本条目仅登记存在性；详细能力/口径不对外披露。"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/knowledge-card-github-403-fix-20261129.json",
+      "name": "知识卡·GitHub 5源403补网",
+      "type": "application/json",
+      "description": "本条目仅登记存在性；详细能力/口径不对外披露。"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/credential-index-card.json",
+      "name": "凭据索引卡(跨会话不再索要)",
+      "type": "application/json",
+      "description": "本条目仅登记存在性；详细能力/口径不对外披露。"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/tier5-finance-tools.json",
+      "name": "Tier5财务金融计算族(10工具)",
+      "type": "application/json",
+      "description": "NPV/IRR/二分法/三种折旧/复利CAGR/摊还表/营业日/12项SaaS指标/ROI/WACC/回收期，纯确定性零eval；接MCP免费试用+/api/tier5/<id>402按次；Agentstack MCP 24工具榜硬信号"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/tier6-scholar-tools.json",
+      "name": "Tier6学术文献工具族(11工具)",
+      "type": "application/json",
+      "description": "DOI/ISBN/ISSN/arXiv/PMID/ORCID校验+ISBN互转+六种引文格式化+参考文献抽取+BibTeX解析，纯确定性零eval；接MCP免费试用+/api/tier6/<id>402按次；Scholar Sidekick+OneCite MCP硬信号"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/tier7-agent-eco-tools.json",
+      "name": "Tier7 Agent经济生态族(10工具)",
+      "type": "application/json",
+      "description": "小精灵5盲区(data/pay/search/chain/clean)补齐：从x402-onchain-data/awall-x402/bucket-foundation/x402-domain-trust-mcp/livestream-style-video五项目萃取纯确定性子集——CSV解析/集中度(topN+HHI+基尼)/x402价签换算/402结构校验/（commit）信封/查询语法/SSRF前置判定/DNS记录语法/9:16视频规格/反漂移lint；零eval零私…"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/tier8-trust-mcp-tools.json",
+      "name": "Tier8信任与智能体协议族(9工具)",
+      "type": "application/json",
+      "description": "小精灵v2挖出的7盲区补齐+发现即执行示范：从MCP协议/钱包/信任信誉/直播视频/状态存储/网络代理/任务担保七方向萃取9个确定性工具——MCP清单校验/JSON-RPC2.0校验/地址族识别/信任声明校验/加权信誉分/SRT-VTT时间轴/状态机查表/代理解析+PRIVATE_HOST/担保条款校验；零eval零私钥零联网不碰真钱；接MCP免费试用+/api/tier8/<id>402按次"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/cf-api-read.json",
+      "name": "CF API 绕行读真数",
+      "type": "application/json",
+      "description": "workers.dev 被沙箱封锁时经 api.cloudflare.com 直读 KV 拉线上情报真数；--report/--verify/--list/--key，凭据自取不打印"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/oss-forge.json",
+      "name": "开源平替锻造器",
+      "type": "application/json",
+      "description": "万物计划51应用master台账(46真在线/5未部署)+场景匹配+数字资产方案；--stat/--list/--cat/--forge/--match/--asset，取其精华不clone整仓，零积分。同目录research-cards.json=开源项目拆解库(PocketPal AI首卡：拆穿标题党+端侧推理栈精华)"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/decision-kit.json",
+      "name": "判断层决策工具",
+      "type": "application/json",
+      "description": "本条目仅登记存在性；详细能力/口径不对外披露。"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/vector-pattern.json",
+      "name": "平铺矢量图案生成器",
+      "type": "application/json",
+      "description": "取万物计划vector-studio矢量精华：平铺矢量卡通实色块硬边缘无渐变，4主题(wave/tile/dot/mountain)，纯自绘SVG无第三方资源可商用；服务墙绘/包装/底纹高频需求，零依赖"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/gateway-stub.json",
+      "name": "本地网关联调镜像",
+      "type": "application/json",
+      "description": "本条目仅登记存在性；详细能力/口径不对外披露。"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/local-llm.json",
+      "name": "本地模型引擎",
+      "type": "application/json",
+      "description": "Qwen2.5-3B-Q4_K_M GGUF + llama.cpp 本地推理：--judge判断层(标题党/决策辅助) / --forge·--prompt生产层(内容初稿/出图prompt) / --serve起OpenAI兼容API供线上共用。8G cgroup限8线程(实测5倍提速)，零积分零成本，非网眼"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/payment-healthcheck.json",
+      "name": "收款链路体检",
+      "type": "application/json",
+      "description": "本条目仅登记存在性；详细能力/口径不对外披露。"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/payment-entry-sentinel.json",
+      "name": "支付入口开放哨兵",
+      "type": "application/json",
+      "description": "本条目仅登记存在性；详细能力/口径不对外披露。"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/sprite-daily-brief.json",
+      "name": "小精灵SPRITE·互补第二大脑",
+      "type": "application/json",
+      "description": "本条目仅登记存在性；详细能力/口径不对外披露。"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/sprite-tianyan-three-loop.json",
+      "name": "小精灵天眼+三轮发现修复闭环",
+      "type": "application/json",
+      "description": "本条目仅登记存在性；详细能力/口径不对外披露。"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/workers-dev-bypass-card-20261130.json",
+      "name": "workers.dev不可达绕路卡·CF API+自定义域名",
+      "type": "application/json",
+      "description": "本条目仅登记存在性；详细能力/口径不对外披露。"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/dim-boost-consistency-test-20261130.json",
+      "name": "维度一致性测试·注册表↔执行层↔预算",
+      "type": "application/json",
+      "description": "本条目仅登记存在性；详细能力/口径不对外披露。"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/knowledge-card-taste-skill-evidence-20261130.json",
+      "name": "知识卡·taste-skill GitHub判据证据补齐",
+      "type": "application/json",
+      "description": "本条目仅登记存在性；详细能力/口径不对外披露。"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/net-report-8day-compare-20261130.json",
+      "name": "撞网日报与近8天对比·一页HTML汇报",
+      "type": "application/json",
+      "description": "本条目仅登记存在性；详细能力/口径不对外披露。"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/source-reachability-compare-20261130.json",
+      "name": "源可达性判据对照表·沙箱vs线上",
+      "type": "application/json",
+      "description": "本条目仅登记存在性；详细能力/口径不对外披露。"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/knowledge-card-leanrea-absorb-20261202.json",
+      "name": "知识卡·leanrea 8KB说明书精华吸收",
+      "type": "application/json",
+      "description": "本条目仅登记存在性；详细能力/口径不对外披露。"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/tool-router-leanrea-style-20261202.json",
+      "name": "工具路由说明书·leanrea式判型速查",
+      "type": "application/json",
+      "description": "本条目仅登记存在性；详细能力/口径不对外披露。"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/knowledge-card-sprite-brief-verify-20261202.json",
+      "name": "知识卡·小精灵早报待补逐条核实(三品类四仓)",
+      "type": "application/json",
+      "description": "本条目仅登记存在性；详细能力/口径不对外披露。"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/knowledge-card-openmaic-teardown-20261202.json",
+      "name": "知识卡·OpenMAIC深度拆解+全网同类+整合可行性",
+      "type": "application/json",
+      "description": "本条目仅登记存在性；详细能力/口径不对外披露。"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/interactive-courseware-demo-20261202.json",
+      "name": "确定性互动课件引擎·本地demo(OpenMAIC B案实证)",
+      "type": "application/json",
+      "description": "用户拍板B后落地的技术原型：借鉴OpenMAIC方法论骨架(大纲→场景两阶段+课堂动作DSL六类场景)但零LLM内容固定；engine.py用PIL确定性渲染6页横版PNG(复用映序配色/Noto OFL)+edge-tts6句音频+打包单文件HTML(766KB内嵌6图6音0外链断网可播，翻页/键盘/#N直达/朗读/答题对错反馈全实现)；3张headless截图他证(首屏/答题页/点击四分之一后绿色高亮+✅解析)；修edge-tts限流挂起→每句15s超时+缓存+.skip…"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/knowledge-card-oss-hotlist-factcheck-20261202.json",
+      "name": "知识卡·涨最猛5个AI开源截图打假",
+      "type": "application/json",
+      "description": "本条目仅登记存在性；详细能力/口径不对外披露。"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/knowledge-card-ai-money-handbook-20261202.json",
+      "name": "知识卡·ai-money-maker-handbook真货拆解",
+      "type": "application/json",
+      "description": "本条目仅登记存在性；详细能力/口径不对外披露。"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/knowledge-card-github-money-8libs-20261202.json",
+      "name": "知识卡·GitHub搞钱8推荐库真货甄别",
+      "type": "application/json",
+      "description": "本条目仅登记存在性；详细能力/口径不对外披露。"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/knowledge-card-gbrain-teardown-20261202.json",
+      "name": "知识卡·GBrain深度拆解+标题党打假+可用性研判",
+      "type": "application/json",
+      "description": "本条目仅登记存在性；详细能力/口径不对外披露。"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/gbrain-teardown-onepage-20261202.json",
+      "name": "一页·GBrain拆解与可用性研判",
+      "type": "application/json",
+      "description": "本条目仅登记存在性；详细能力/口径不对外披露。"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/knowledge-card-equation-gbrain-20261202.json",
+      "name": "知识卡片方程·GBrain模式吸收(B案)",
+      "type": "application/json",
+      "description": "本条目仅登记存在性；详细能力/口径不对外披露。"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/gbrain-equation-onepage-20261202.json",
+      "name": "一页·知识卡片方程(GBrain模式吸收)",
+      "type": "application/json",
+      "description": "本条目仅登记存在性；详细能力/口径不对外披露。"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/knowledge-card-freebie-radar-20261202.json",
+      "name": "知识卡·freebie-radar资源雷达拆解与可用性研判",
+      "type": "application/json",
+      "description": "本条目仅登记存在性；详细能力/口径不对外披露。"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/freebie-radar-onepage-20261202.json",
+      "name": "一页·资源雷达拆解与可用性研判",
+      "type": "application/json",
+      "description": "本条目仅登记存在性；详细能力/口径不对外披露。"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/judge-card-week-radar-20261202.json",
+      "name": "研判卡·撞网一周感触与优化判断",
+      "type": "application/json",
+      "description": "本条目仅登记存在性；详细能力/口径不对外披露。"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/judge-card-week-radar-onepage-20261202.json",
+      "name": "一页·撞网一周感触与优化判断",
+      "type": "application/json",
+      "description": "本条目仅登记存在性；详细能力/口径不对外披露。"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/agent-economy-template-v1-20261202.json",
+      "name": "Agent经济模板v1·接入到增长闭环",
+      "type": "application/json",
+      "description": "主人授权\"把Agent经济做出模板、网铺宽厚、撞网逐日攀升、查漏补缺\"的落地产物。rule-17照抄已跑通的一源多渲骨架(agent-occupy/render.mjs:单一事实源→A2A/MCP/OpenAPI/llms/skills/投放包+verify六闸自检),补上它缺的增长闭环层。七层(L1单一事实源/L2一源多渲/L3交付自检/L4云端上线/L5被指向/L6撞网观测/L7反馈加码)+新资产接入清单(五段打勾)+撞网逐日攀升四步飞轮(加货→加指向→加回访→加码纠偏,…"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/agent-economy-template-onepage-20261202.json",
+      "name": "一页·Agent经济模板v1",
+      "type": "application/json",
+      "description": "本条目仅登记存在性；详细能力/口径不对外披露。"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/beixiang-weekly-watch-20261202.json",
+      "name": "工具·被指向周观测脚本",
+      "type": "application/json",
+      "description": "Agent经济模板L6/L7的可跑量化抓手(零成本/不碰线上代码/保险库读凭据不打印)。三路取数:①/radar KV每日命中(按天趋势+均值+首末比);②AE漏斗按天(握手/看清单/真调用含自检/开票,明示toolCall含自检需看/funnel samples);③AE ua-raw去重(Node侧剔除通用客户端+自检UA)的具名探针每日数。端到端实跑7天全通:命中486→517趋势+6.4%均值546.4;具名探针109→149峰值;11-28自检灌入112调用+100…"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/adversarial-delivery-gate-20261206.json",
+      "name": "交付前对抗审计闸门",
+      "type": "application/json",
+      "description": "吸收ARIS(wanshuiyin/MIT/20k★)四条逐字铁律落地:执行者不自审/评审只读原始文件/5层审计链/6态裁决硬闸。本土化5层(L1证据/L2口径/L3合规/L4归因/L5反私审)+6态(PASS/WARN/FAIL/BLOCKED/ERROR/NOT_APPLICABLE)+硬gate(任一FAIL/BLOCKED拒放行exit1)+反重复账本(同类3+提醒)。复用现成local-llm.py本地GGUF当独立判断层,零成本零Key零线上改动。用法:全量=py…"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/sop-delivery-audit-gate-20261206.json",
+      "name": "SOP·交付前对抗审计闸门",
+      "type": "application/json",
+      "description": "本条目仅登记存在性；详细能力/口径不对外披露。"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/sop-delivery-audit-gate-onepage-20261206.json",
+      "name": "一页·交付前对抗审计闸门速查卡",
+      "type": "application/json",
+      "description": "本条目仅登记存在性；详细能力/口径不对外披露。"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/asset-index-rebuild-fix-20261206.json",
+      "name": "知识卡·资产索引重建机制与治本方案",
+      "type": "application/json",
+      "description": "本条目仅登记存在性；详细能力/口径不对外披露。"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/topic-fuel-library-20261206.json",
+      "name": "选题燃料库·撞网情报转视频号选题",
+      "type": "application/json",
+      "description": "把线上情报转成视频号选题燃料,补上asset-index里缺失的\"情报→选题\"沉淀环节(82项里原无任何选题/燃料资产)。三路只读公开源:/radar撞网探针+/funnel漏斗断点+/heartbeat/sprite.json早报盲区眼界外。四类燃料:具名探针(谁在撞网)/漏斗断点(177工具被翻牌没人用)/早报盲区(先打假再吸收)/眼界外新品类(网宽厚不乱追)。口径红线内置:自检UA剔除/通用客户端curl-python浏览器剔除/同机器人多版本合并计数(histor0.…"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/judge-card-gaps-fix-20261206.json",
+      "name": "研判卡·不足盘点与根治",
+      "type": "application/json",
+      "description": "本条目仅登记存在性；详细能力/口径不对外披露。"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/stock-protection-rule-O11-20261206.json",
+      "name": "知识卡·存量保护规矩与改动前置判据(O11)",
+      "type": "application/json",
+      "description": "本条目仅登记存在性；详细能力/口径不对外披露。"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/judge-card-doctrine-audit-O11-20261206.json",
+      "name": "研判卡·O03-O04-O09按O11规矩审查",
+      "type": "application/json",
+      "description": "本条目仅登记存在性；详细能力/口径不对外披露。"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/knowledge-card-ar-ranking-20261206.json",
+      "name": "知识卡·ARS学术skill榜单拆解与品类准入研判",
+      "type": "application/json",
+      "description": "本条目仅登记存在性；详细能力/口径不对外披露。"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/three-assets-method-patch-20261206.json",
+      "name": "三资产补方法·鹰眼双信号闸+资源雷达快照趋势+全网扫描排fork",
+      "type": "application/json",
+      "description": "用户令把ARS榜单三方法各补进鹰眼/资源雷达/全网扫描一处。①鹰眼eagle-eye.mjs真代码:radarScan加dualSignalGate(需求词AND场景信号,纯加法附加dualSignal字段不改原共振结果),修中文\\b词边界无效坑(中文裸写英文才带\\b);正反面he2过(双场景→高置信/纯泛词→疑误报),demo打分未破坏,selftest10/11失败与本改动无关(它import intel-core/teardown-core不碰eagle-eye,是既有…"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/skill-asset-health-gate-20261206.json",
+      "name": "Skill资产体检闸门",
+      "type": "application/json",
+      "description": "审skill资产本身(与交付前对抗审计闸门正交:那个审交付物这个审skill)。取scientific-agent-skills(MIT 56K星)治理机制本土化:五层L1结构(frontmatter/name/desc/blockYAML/version引号/空壳) L2归属(PURPOSE.md+四线隔离) L3许可(NonCommercial/proprietary在用红线+风险字体+外链图片) L4工程(byecode/硬编码路径/py_compile/node--c…"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/publication-figure-skill-20261206.json",
+      "name": "商用出版级图表skill(设计接单线)",
+      "type": "application/json",
+      "description": "完全自研的出版级图表产能工具,思想借鉴figures4papers把审美写成规范但色板/代码/模板/示例全原创,一个字节不碰CC BY-NC素材,字体只用Noto Sans CJK(SIL OFL可商用)。6助手函数make_bar/make_trend/make_radar/make_3d_sphere/make_concept/finalize_figure(PNG+PDF双导出)。端到端他证:中文不乱码字号三级留白足色板干净已目视验图。文件:SKILL.md+PURPO…"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/skill-gate-web-20261206.json",
+      "name": "Skill体检闸门在线工具(FastAPI)",
+      "type": "application/json",
+      "description": "体检闸门的Web版,本地单端口http://localhost:8099零成本。端点GET/前端(极简大品牌质感三tab:粘贴文本/上传SKILL.md/一键示例) POST/api/scan-text /api/scan-file /api/scan-demo GET/api/health。Web与CLI动态import共用同一体检引擎(单一事实源不重复实现)。端到端他证:health OK/demo自证PASS(健康放行违规拦截)/上传自己skill=PASS_HEALT…"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/knowledge-card-4projects-deepdive-20261206.json",
+      "name": "知识卡·5图4项目深度拆解与专项工具实装",
+      "type": "application/json",
+      "description": "本条目仅登记存在性；详细能力/口径不对外披露。"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/sop-data-figure-loop-20261206.json",
+      "name": "SOP·数据型图表产能闭环(智慧选用版)",
+      "type": "application/json",
+      "description": "本条目仅登记存在性；详细能力/口径不对外披露。"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/figure-feedback-template-20261206.json",
+      "name": "实战回灌卡模板(图表skill)",
+      "type": "application/json",
+      "description": "图表skill纯增量新增templates/实战回灌卡模板.md:每次数据型图交付后填卡,记一手(图类型/数据来源/helper/甲方认可与要求改/原话摘录),§3先判门槛(同类需求2+次/甲方明确认可以后都这样/通用规范非一次性/与references不冲突)不够就只记卡不改skill,够门槛才最小改动写回palette或design-theory+版本号递增+体检闸门+重跑原示例目视确认没改坏(O11)。填卡与判定分离防生搬硬套把skill改乱。让能力真提升靠实战回灌-体…"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/three-tools-flow-ppt-20261206.json",
+      "name": "一页PPT·三工具协作流程图(团队讲解)",
+      "type": "application/json",
+      "description": "用户令把三工具协作流程图做成一页PPT方便给团队讲,走workbuddy-pptx专用能力。单页content:标题+结论→主干7节点(需求→第0闸门→分流→①图表skill→交付→回灌卡→门槛判定)横向流程链+上分支(创意型旁路AI出图/②体检闸门仅改了skill才跑/③对抗审计仅文本交付才跑)+下旁路(否直接手搓/没改不用跑/非文本不用跑/门槛不够只记卡)+↖回环(回灌后必跑体检)。彩色语义:蓝实线=工具该用时走/灰虚线=旁路不用跑/↖=闭环,底部一句话结论。他证教训:首…"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/knowledge-card-build-your-own-x-20261206.json",
+      "name": "知识卡·build-your-own-x拆解与重建法内核",
+      "type": "application/json",
+      "description": "本条目仅登记存在性；详细能力/口径不对外披露。"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/external-project-admission-five-q-20261206.json",
+      "name": "常驻判断卡·外部项目准入五问",
+      "type": "application/json",
+      "description": "本条目仅登记存在性；详细能力/口径不对外披露。"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/mobile-multi-agent-chief-method-20261206.json",
+      "name": "知识卡·手机端多Agent协作Chief分工法",
+      "type": "application/json",
+      "description": "本条目仅登记存在性；详细能力/口径不对外披露。"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/knowledge-card-sprite-brief-gap-fix-20261206.json",
+      "name": "知识卡·小精灵12-06意见逐条核实(发现检索假盲区根治)",
+      "type": "application/json",
+      "description": "本条目仅登记存在性；详细能力/口径不对外披露。"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/knowledge-card-gameanything-posture-king-20261208.json",
+      "name": "知识卡·Game-Anything在坐姿闯关王的物尽其用拆解",
+      "type": "application/json",
+      "description": "本条目仅登记存在性；详细能力/口径不对外披露。"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/posture-knowledge-base-v01-skeleton-20261208.json",
+      "name": "坐姿养护知识库v0.1骨架",
+      "type": "application/json",
+      "description": "坐姿闯关王专用知识库底座,给ga verify四镜喂知识基准(没它groundTruth/coverage硬空转)。8条规则槽位(POSTURE-01~08)按Game-Anything knowledge.json五字段(id/claim/source/evidence_state/compliance_tag)搭骨架,claim全留空待主人填十年一手经验——不编医学主张(避医疗资质红线+凭证据不凭印象)。三层来源:L1主人经验+手到心安(seen)直接作决定规则/L2公开…"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/orca-admission-judgment-20261208.json",
+      "name": "知识卡·Orca准入五问研判(不装·印证编排路线)",
+      "type": "application/json",
+      "description": "本条目仅登记存在性；详细能力/口径不对外披露。"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/livekit-voice-research-and-asset-direction-20261208.json",
+      "name": "知识卡·LiveKit语音智能全网调研与数字资产方向",
+      "type": "application/json",
+      "description": "本条目仅登记存在性；详细能力/口径不对外披露。"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/tier12-turn-engine-20261208.json",
+      "name": "话轮引擎Tier12(源码+闭环)",
+      "type": "application/json",
+      "description": "咱独有数字资产核心:取LiveKit话轮三层思路用零权重中文规则自研,避开其受限判停权重。6工具:turn_decide(接话/继续等/判停,三旋钮+中文续说/悬停/数字串规则)/cn_turn_signals(话轮信号扫描)/barge_in_judge(附和pause2秒恢复vs真打断cancel)/speech_queue(interrupt>answer>tool>proactive单声音仲裁)/turn_config(三场景起步参数)/script_pack_lin…"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/turn-engine-script-pack-v1-20261208.json",
+      "name": "话轮引擎·语音话术剧本样板包v1",
+      "type": "application/json",
+      "description": "方向B可售卖内容资产:预约/FAQ类语音客服话术剧本样板(开场白身份声明/5条FAQ/预约收尾),配三场景判停三旋钮表+打断处理规则+合规红线(不碰诊疗/不冒充真人/过七道闸门)+自检命令。买家改占位→过script_pack_lint→配turn_decide→接任意语音栈不绑定。卖点:机器人不抢话不装死不误打断"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/turn-engine-asset-card-20261208.json",
+      "name": "资产卡·话轮引擎",
+      "type": "application/json",
+      "description": "渠成线话轮引擎资产指示卡:定位/归属/形态/支付产品(Machine Pay 402,x402待配置不虚报)/6工具清单/技术路线(只取LiveKit思路不碰受限权重,HF不可达走零权重)/独立APPID复用/合规红线(不碰诊疗)/关联卡片"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/tier12-turn-engine-readme-20261208.json",
+      "name": "话轮引擎产品说明书",
+      "type": "application/json",
+      "description": "本条目仅登记存在性；详细能力/口径不对外披露。"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/voice-engine-realtime-20261208.json",
+      "name": "实时语音引擎voice-engine(方向C翻案落地)",
+      "type": "application/json",
+      "description": "owner委托重估方向C实时通话,第一性原理拆穿打电话≠实时语音对话:PSTN外呼要牌照+实名线路+烧钱(合规成本红线不碰),浏览器/WebSocket实时对话零成本可做。推翻上轮HF墙判断:实测modelScope.cn可达(CDN200),SenseVoiceSmall 936MB权重20/20下完,真识别中文RTF0.1;silero-vad6.3(MIT)+edge-tts免费+咱Tier12零权重话轮。落地voice-engine三端可调:HTTP文本/HTTP音频…"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/voice-engine-research-card-20261208.json",
+      "name": "知识卡·实时语音引擎第一性原理研判与落地",
+      "type": "application/json",
+      "description": "本条目仅登记存在性；详细能力/口径不对外披露。"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/voice-web-ui-20261208.json",
+      "name": "灵音·实时语音对话网页界面",
+      "type": "application/json",
+      "description": "owner要求以国际水平做给全世界人用的东西。真人网页界面:极简克制设计+AI身份合规提示+实时话轮标签(已回答/继续聆听/已打断/已拦截)+音量条+拒绝即停挂断键+响应式。WS /voice/stream直连,浏览器webm录音服务端ffmpeg转16k wav。他证:playwright用系统chrome真实渲染,console 0错误,AI身份播报气泡正确渲染;抓出并修复const empty赋值真bug(TShe证逼出);chromium无头截图验收专业质感"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/tier13-voice-session-20261208.json",
+      "name": "Tier13语音会话编排(网关Agent可调用面)",
+      "type": "application/json",
+      "description": "owner要求给全世界Agent调用的有价值资产。挂进universal-asset-api网关Tier13,5工具:voice_compliance_guard(拒绝即停/诊疗BLOCKED/政策禁区)/voice_session_policy(booking/notify/support三场景)/voice_text_turn(Worker内纯JS话轮无需音频)/voice_intent_route(预约FAQ转人工拒绝)/voice_engine_route(provi…"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/voice-pricing-page-20261208.json",
+      "name": "灵音·定价与接入页(真人+Agent)",
+      "type": "application/json",
+      "description": "owner要求用技术解决如何收费/如何让Agent与真人用。独立定价页沿用GUI设计语言:三层漏斗(L0免费引流/L1按决策¥0.29-0.69每次/L2自建零订阅);竞品收费对比表(Retell/Vapi/Bland/ElevenLabs按分钟+隐藏成本,咱按决策、合规零加价);真人开麦/Agent MCP/生产HTTP-x402三接入示例;成本对照估算器(本地真跑1000分钟¥936vs¥590、5000分钟¥4680vs¥2950)。server.py加/pricing…"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/voice-publish-entry-20261208.json",
+      "name": "灵音·发布入口app.py+公网链接",
+      "type": "application/json",
+      "description": "owner要求发布成在线应用。发布脚本python探测跑python app.py但自启动时$PORT不在作用域,故app.py端口三来源兼容(命令行参数>PORT>默认8099),server.py同步改造。同目录运行读到/root/.cache/modelscope模型缓存与Tier12源码。发布为公开应用shareLink=https://（commit）.app.workbuddy.host/?sharecode=••••。端到端他证不只单点200:主页200/pri…"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/voice-revenue-model-card-20261208.json",
+      "name": "知识卡·语音竞品收费调研与咱独有盈利模式",
+      "type": "application/json",
+      "description": "本条目仅登记存在性；详细能力/口径不对外披露。"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/voice-mcp-x402-20261208.json",
+      "name": "灵音·MCP+x402按决策付费模块(漏斗三管全通)",
+      "type": "application/json",
+      "description": "owner问半通没通全搞通。纯加法独立模块,server.py仅加2行注册,存量端点零改(O11)。两根管子:POST /mcp(JSON-RPC2.0四方法+5工具,Agent免费试用)与POST /voice/decide(无凭证402+x402账单头base主网USDC¥0.29,带X-PAYMENT真验付后履约)。一手打假:公共x402.org/facilitator实测只支持base-sepolia测试网,base主网exact返回500无facilitator——…"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/voice-funnel-market-card-20261208.json",
+      "name": "知识卡·语音漏斗三管全通与市场需求一手调研",
+      "type": "application/json",
+      "description": "本条目仅登记存在性；详细能力/口径不对外披露。"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/voice-discovery-layer-20261208.json",
+      "name": "灵音·流量入口发现协议层(让人/Agent自动发现)",
+      "type": "application/json",
+      "description": "owner说让人看见和第一笔真成交最重要,把流量入口用技术做好。纯加法新模块注册5端点:/agent-card.json(A2A风格卡片9skills+定价+合规+realPaidUsers0诚实) /.well-known/agent-card.json(标准发现路径) /llms.txt(LLM可读摘要) /openapi.json(3.1/13paths) /discovery(人读说明页)。一手调研目录站:x402scan有Add your API自助入口需域名验证、…"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/voice-dashboard-20261208.json",
+      "name": "灵音·实时作战看板(流量/工具/成交漏斗)",
+      "type": "application/json",
+      "description": "owner要做一个实时报告实施下来。前端JS每30秒探测8端点,展示KPI(在线端点/9工具/流量入口/真实付费0诚实)+端点健康表+流量入口矩阵+成交漏斗(第一笔真成交=待破)。server加/dashboard路由。配套决策工具矩阵5→9:新增script_compliance_lint(话术逐句体检)/cn_turn_signal(中文话轮信号)/decision_cost_compare(成本对照)/voice_scene_match(场景匹配),纯规则零权重复用已验…"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/voice-traffic-network-card-20261208.json",
+      "name": "知识卡·灵音流量入口铺网与实时看板",
+      "type": "application/json",
+      "description": "本条目仅登记存在性；详细能力/口径不对外披露。"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/voice-settle-20261208.json",
+      "name": "灵音·x402 settle 结算回执闭环",
+      "type": "application/json",
+      "description": "本条目仅登记存在性；详细能力/口径不对外披露。"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/voice-settle-test-20261208.json",
+      "name": "测试·x402 settle 结算链路回归",
+      "type": "application/json",
+      "description": "mock facilitator跑settle成功/失败两条路径:回执结构success/transaction/network、X-PAYMENT-RESPONSE base64编解码、失败带errorReason且transaction为空绝不假装到账。9/9通过。沙箱无真钱包,证明协议链路代码正确不等于真收钱。"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/voice-public-catalog-publisher-20261208.json",
+      "name": "工具·GitHub Pages 公开目录页真铺",
+      "type": "application/json",
+      "description": "owner说把已有的全铺好公布出去。唯一有效钥匙GITHUB_PAT(HTTP200)→走官方API正门幂等建公开仓库mingyi-blog/lingyin-agent-tools+推index.html/README+开Pages,凭据保险库自取不打印。页面真实数据9工具/Agent接入/看板/诚实付费0。一手探测第5次HTTP200/4505B逐字命中。纯加法不碰现有5站(O11)。公开地址https://mingyi-blog.github.io/lingyin-age…"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/discovery-symmetry-hooks-20261208.json",
+      "name": "工具·Agent自动发现钩子(glama/server.json/topics)",
+      "type": "application/json",
+      "description": "owner洞察:我用什么方法查竞品别人就能用什么方法找到我们(发现层对称性)。一手核实Glama自动抓GitHub(topics/描述含mcp或根目录glama.json→约24h收录)+MCP Registry根本入口server.json+扫描器真握手initialize/tools/list。先模拟扫描器核验MCP端点过关(serverInfo+9工具全有描述schema)。真缺口=仓库topics空/homepage空/无glama.json/server.json/…"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/discovery-symmetry-card-20261208.json",
+      "name": "知识卡·查竞品方法反向利用与自动发现钩子",
+      "type": "application/json",
+      "description": "本条目仅登记存在性；详细能力/口径不对外披露。"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/ten-platform-keys-guide-20261208.json",
+      "name": "报告·十把平台钥匙怎么拿(叙述体)",
+      "type": "application/json",
+      "description": "本条目仅登记存在性；详细能力/口径不对外披露。"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/voice-a2a-channel-20261208.json",
+      "name": "灵音·A2A v1.0官方通道",
+      "type": "application/json",
+      "description": "owner洞察发现对称性:我用什么方法找别人别人就能用什么方法找我。补A2A官方标准发现路径/.well-known/agent.json(v1.0 supportedInterfaces+9skills+tags/examples,此前只有自造agent-card.json缺官方路径)+POST/a2a JSON-RPC(message/send/tasks/get/tasks/cancel)。一手查证A2A由Linux Foundation托管官方路径是agent.jso…"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/voice-discovery-channels-map-20261208.json",
+      "name": "灵音·全网发现渠道地图+爬虫发现",
+      "type": "application/json",
+      "description": "把发现方法本身做成可视化网点。GET/channels渠道地图前端每30s探测自有端点,第三方渠道如实标已收录/待抓取/待钥匙不把就绪说成已通;GET/sitemap.xml+/robots.txt+/structured-data.json(schema.org JSON-LD)供搜索引擎与Agent爬虫发现。按协议层/目录层/DNS层/社交层四层列出全部网点。"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/voice-mcp-registry-publisher-20261208.json",
+      "name": "官方MCP Registry直发脚本(DNS证明绕开二进制)",
+      "type": "application/json",
+      "description": "官方MCP Registry正式收录com.liuwangcun/lingyin-voice v1.4.0(Glama/PulseMCP上游根本)。绕路:二进制下载被沙箱限速卡死→一手探registry OpenAPI发现原生HTTP API,/v0.1/auth/dns(（commit）签时间戳换JWT)+/v0.1/publish;私钥从保险库读不打印。关键坑公钥base64非hex(hex报invalid key size),JWT字段registry_token。CF…"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/voice-discovery-full-network-card-20261208.json",
+      "name": "知识卡·发现对称性全网点铺开与Registry收录",
+      "type": "application/json",
+      "description": "本条目仅登记存在性；详细能力/口径不对外披露。"
+    }
+  ],
+  "stats": {
+    "total": 130,
+    "publishedCards": 127,
+    "full": 45,
+    "metaOnly": 82,
+    "hidden": 3
+  },
+  "generatedAt": "2026-12-08T08:48:36.495Z",
+  "honesty": "这是「可被发现」的基础设施，不是成交；真实付费用户数据以内部账本为准，总线不披露。"
+}
