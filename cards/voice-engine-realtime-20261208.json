@@ -1,0 +1,13 @@
+{
+  "id": "voice-engine-realtime-20261208",
+  "name": "实时语音引擎voice-engine(方向C翻案落地)",
+  "kind": "工具",
+  "disclosure": "full",
+  "discoveredAt": "2026-12-08T08:48:36.495Z",
+  "ability": "owner委托重估方向C实时通话,第一性原理拆穿打电话≠实时语音对话:PSTN外呼要牌照+实名线路+烧钱(合规成本红线不碰),浏览器/WebSocket实时对话零成本可做。推翻上轮HF墙判断:实测modelScope.cn可达(CDN200),SenseVoiceSmall 936MB权重20/20下完,真识别中文RTF0.1;silero-vad6.3(MIT)+edge-tts免费+咱Tier12零权重话轮。落地voice-engine三端可调:HTTP文本/HTTP音频…",
+  "status": "2026-12-08落盘·方向C翻案·三端可调·他证全通·真钱口径不变",
+  "invoke": {
+    "hint": "MCP streamable-http · initialize → tools/list → tools/call",
+    "machinePay": "x402 USDC on Base · 免费试用每次调用"
+  }
+}
