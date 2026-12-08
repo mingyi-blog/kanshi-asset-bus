@@ -1,0 +1,13 @@
+{
+  "id": "discovery-symmetry-hooks-20261208",
+  "name": "工具·Agent自动发现钩子(glama/server.json/topics)",
+  "kind": "工具",
+  "disclosure": "full",
+  "discoveredAt": "2026-12-08T08:48:36.495Z",
+  "ability": "owner洞察:我用什么方法查竞品别人就能用什么方法找到我们(发现层对称性)。一手核实Glama自动抓GitHub(topics/描述含mcp或根目录glama.json→约24h收录)+MCP Registry根本入口server.json+扫描器真握手initialize/tools/list。先模拟扫描器核验MCP端点过关(serverInfo+9工具全有描述schema)。真缺口=仓库topics空/homepage空/无glama.json/server.json/…",
+  "status": "2026-12-08落盘·自动发现钩子补齐·非主人令",
+  "invoke": {
+    "hint": "MCP streamable-http · initialize → tools/list → tools/call",
+    "machinePay": "x402 USDC on Base · 免费试用每次调用"
+  }
+}
