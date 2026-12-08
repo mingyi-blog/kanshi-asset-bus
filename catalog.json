@@ -791,15 +791,33 @@
       "name": "知识卡·发现对称性全网点铺开与Registry收录",
       "type": "application/json",
       "description": "本条目仅登记存在性；详细能力/口径不对外披露。"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/asset-discovery-bus-20261208.json",
+      "name": "全资产发现总线·生成器",
+      "type": "application/json",
+      "description": "owner问查竞品渠道能否反向做成所有资产被发现的网点，选方案B落地。读asset-index真源→三档分层(full45/meta82/hidden3)→脱敏(sharecode/路径/hash/真钱口径)→生成ARD v0.91总目录+127卡片+llms.txt+前沿占位(ai-agent/erc-8004/oasf)+人读首页。纯加法不碰线上worker/402轨道。"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/asset-bus-publisher-20261208.json",
+      "name": "全资产发现总线·GitHub Pages发布器",
+      "type": "application/json",
+      "description": "复用publish_catalog_page.py的PAT正门模式(保险库自取不打印/幂等sha更新)，新建独立仓库mingyi-blog/kanshi-asset-bus，139文件全推(139/139·0失败)，Pages开启。修真实的Pages坑:点开头目录.well-known不被serve→补根路径ard.json单文件推送。端到端线上全200。地址https://mingyi-blog.github.io/kanshi-asset-bus/。"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/asset-discovery-bus-card-20261208.json",
+      "name": "知识卡·全资产发现总线",
+      "type": "application/json",
+      "description": "本条目仅登记存在性；详细能力/口径不对外披露。"
     }
   ],
   "stats": {
-    "total": 130,
-    "publishedCards": 127,
-    "full": 45,
-    "metaOnly": 82,
+    "total": 133,
+    "publishedCards": 130,
+    "full": 47,
+    "metaOnly": 83,
     "hidden": 3
   },
-  "generatedAt": "2026-12-08T08:48:36.495Z",
+  "generatedAt": "2026-12-08T08:57:59.874Z",
   "honesty": "这是「可被发现」的基础设施，不是成交；真实付费用户数据以内部账本为准，总线不披露。"
 }
