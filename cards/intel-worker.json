@@ -1,0 +1,13 @@
+{
+  "id": "intel-worker",
+  "name": "零积分情报机",
+  "kind": "通道",
+  "disclosure": "full",
+  "discoveredAt": "2026-12-08T08:48:36.495Z",
+  "ability": "Cloudflare Cron 每天北京08:30自动采集情报/拆解开源+零积分锻造资产写KV，zero-LLM·zero-credit；/intel/today + /intel/forge",
+  "status": "线上每天真跑·锻造v2+读侧兜底(免KV写)(2026-11-26接入)",
+  "invoke": {
+    "hint": "见公开能力目录 / 真人入口页",
+    "machinePay": "x402 USDC on Base · 免费试用每次调用"
+  }
+}
