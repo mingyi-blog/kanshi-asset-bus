@@ -1,0 +1,42 @@
+{
+  "asset": "pass",
+  "name": "通用数字资产通行证",
+  "duration": "30s",
+  "hookIsRealQuestion": true,
+  "segments": [
+    {
+      "t": "0-3s",
+      "type": "hook",
+      "text": "批量、高频调用，能不能不用每次都单独付一次费？"
+    },
+    {
+      "t": "3-22s",
+      "type": "answer",
+      "text": "可以看一下通用数字资产通行证：一次购买（¥19.90，或 x402 约 $2.80 USDC）拿到统一通行凭证，供批量/高频的工作流 Agent 使用，免去逐次计费。端点 GET https://api.liuwangcun.com/pass，无凭证返回 HTTP 402 + 账单，付款后带 pay"
+    },
+    {
+      "t": "22-30s",
+      "type": "cta",
+      "text": "想要能直接被调用的版本？搜「通用数字资产通行证」，端点 https://api.liuwangcun.com/pass，按次付费、未付款返回 402。评论区扣「1」发你接入方式。"
+    }
+  ],
+  "publishNote": {
+    "title": "批量、高频调用，能不能不用每次都单独付一次费？",
+    "tags": [
+      "#AI工具",
+      "#Agent",
+      "#干货",
+      "#按次付费",
+      "#确定性工具"
+    ],
+    "aiDisclosure": "含 AI 生成内容",
+    "platformFit": [
+      "视频号",
+      "小红书",
+      "抖音",
+      "B站",
+      "快手"
+    ],
+    "compliance": "不碰政策话题；规则辅助声明已在答案页；无绝对化用语"
+  }
+}
