@@ -1,0 +1,42 @@
+{
+  "asset": "wenshu",
+  "name": "文枢·中文处理全栈",
+  "duration": "30s",
+  "hookIsRealQuestion": true,
+  "segments": [
+    {
+      "t": "0-3s",
+      "type": "hook",
+      "text": "简体转繁体、中文转拼音，有没有不依赖大模型的确定性工具？"
+    },
+    {
+      "t": "3-22s",
+      "type": "answer",
+      "text": "文枢·中文处理全栈提供 fan 简繁转换、pinyin 拼音、proof 校对三个确定性算子，POST 独立 MCP 端点即可拿到稳定结果，不接大模型、可复现。单次约 ¥0.01–0.02，属独立端点（腾讯云 SCF）单独计费，不计入主网关 6 个在线计费 SKU。面向中文处理与文档工作流 Agen"
+    },
+    {
+      "t": "22-30s",
+      "type": "cta",
+      "text": "想要能直接被调用的版本？搜「文枢·中文处理全栈」，端点 https://1519149223-3an8yuvtq6.ap-shanghai.tencentscf.com/mcp，按次付费、未付款返回 402。评论区扣「1」发你接入方式。"
+    }
+  ],
+  "publishNote": {
+    "title": "简体转繁体、中文转拼音，有没有不依赖大模型的确定性工具？",
+    "tags": [
+      "#AI工具",
+      "#Agent",
+      "#干货",
+      "#按次付费",
+      "#确定性工具"
+    ],
+    "aiDisclosure": "含 AI 生成内容",
+    "platformFit": [
+      "视频号",
+      "小红书",
+      "抖音",
+      "B站",
+      "快手"
+    ],
+    "compliance": "不碰政策话题；规则辅助声明已在答案页；无绝对化用语"
+  }
+}
