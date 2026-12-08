@@ -1,0 +1,13 @@
+{
+  "id": "agent-occupy-render",
+  "name": "一源多渲占位链",
+  "kind": "资产",
+  "disclosure": "full",
+  "discoveredAt": "2026-12-08T08:48:36.495Z",
+  "ability": "asset.source.mjs单一事实源→机器可读层+图文说明书+平台投放包，零依赖",
+  "status": "在用",
+  "invoke": {
+    "hint": "见公开能力目录 / 真人入口页",
+    "machinePay": "x402 USDC on Base · 免费试用每次调用"
+  }
+}
