@@ -1,0 +1,13 @@
+{
+  "id": "voice-dashboard-20261208",
+  "name": "灵音·实时作战看板(流量/工具/成交漏斗)",
+  "kind": "工具",
+  "disclosure": "full",
+  "discoveredAt": "2026-12-08T08:48:36.495Z",
+  "ability": "owner要做一个实时报告实施下来。前端JS每30秒探测8端点,展示KPI(在线端点/9工具/流量入口/真实付费0诚实)+端点健康表+流量入口矩阵+成交漏斗(第一笔真成交=待破)。server加/dashboard路由。配套决策工具矩阵5→9:新增script_compliance_lint(话术逐句体检)/cn_turn_signal(中文话轮信号)/decision_cost_compare(成本对照)/voice_scene_match(场景匹配),纯规则零权重复用已验…",
+  "status": "2026-12-08落盘·实时看板+9工具矩阵·线上他证·非主人令",
+  "invoke": {
+    "hint": "MCP streamable-http · initialize → tools/list → tools/call",
+    "machinePay": "x402 USDC on Base · 免费试用每次调用"
+  }
+}
