@@ -1,0 +1,13 @@
+{
+  "id": "zero-credit-forge",
+  "name": "零积分锻造器",
+  "kind": "资产",
+  "disclosure": "full",
+  "discoveredAt": "2026-12-08T08:48:36.495Z",
+  "ability": "纯JS确定性锻造：情报信号→四类形态分类→Markdown文本资产，零LLM零积分，云上/本地可跑",
+  "status": "今天新造",
+  "invoke": {
+    "hint": "见公开能力目录 / 真人入口页",
+    "machinePay": "x402 USDC on Base · 免费试用每次调用"
+  }
+}
