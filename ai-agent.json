@@ -1,0 +1,21 @@
+{
+  "$schema": "https://aiia.ro/schemas/ai-agent.json",
+  "format": "ai-agent.json",
+  "version": "0.1",
+  "name": "瞰势资产发现总线",
+  "description": "厂商中立 Agent 发现清单占位（Aiia 提案）。格式声明就位，等待主流引擎消费。",
+  "endpoints": {
+    "catalog": "https://mingyi-blog.github.io/kanshi-asset-bus/catalog.json",
+    "llms": "https://mingyi-blog.github.io/kanshi-asset-bus/llms.txt"
+  },
+  "capabilities": [
+    "asset-discovery",
+    "mcp-tools",
+    "x402-machine-payment"
+  ],
+  "trust": {
+    "domainOwnership": "did:web:mingyi-blog.github.io",
+    "signedCard": "https://mingyi-blog.github.io/kanshi-asset-bus/.well-known/agent-card.json"
+  },
+  "status": "占位声明（非已认证）"
+}
