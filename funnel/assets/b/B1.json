@@ -1,0 +1,12 @@
+{
+  "id": "b1-aeo-answers",
+  "name": "AEO答案页+短视频脚本",
+  "status": "已上线（上轮）",
+  "url": "https://mingyi-blog.github.io/kanshi-asset-bus/aeo/",
+  "stats": {
+    "assets": 8,
+    "questions": 25
+  },
+  "note": "真问句来自 QUERY_INTENTS 市场实搜，不编造；线上 26 文件全200",
+  "honesty": "可被引用≠被引用≠成交；不承诺搜索首位"
+}
