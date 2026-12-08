@@ -809,15 +809,27 @@
       "name": "知识卡·全资产发现总线",
       "type": "application/json",
       "description": "本条目仅登记存在性；详细能力/口径不对外披露。"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/aeo-content-funnel-20261208.json",
+      "name": "L5内容放大层·AEO答案页+短视频脚本生成器",
+      "type": "application/json",
+      "description": "owner问发现对称性怎么变成盈利模式,逆言钉死三断点(被搜到≠被选中≠付费),拍板A补L5内容放大层。只读QUERY_INTENTS真问句(8资产25问句·市场实搜)不编造→AEO答案页(问句h2+前置答案+FAQPage JSON-LD)+30秒短视频脚本(真问句钩子+CTA)→26文件推到asset-bus的aeo/子目录。端到端抓修3字段bug(端点域名/price对象/CTA)。内容≠发布≠成交,投递留本机O10。"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/discovery-revenue-funnel-card-20261208.json",
+      "name": "知识卡·发现转变现五层漏斗与L5内容放大层",
+      "type": "application/json",
+      "description": "本条目仅登记存在性；详细能力/口径不对外披露。"
     }
   ],
   "stats": {
-    "total": 133,
-    "publishedCards": 130,
-    "full": 47,
-    "metaOnly": 83,
+    "total": 135,
+    "publishedCards": 132,
+    "full": 48,
+    "metaOnly": 84,
     "hidden": 3
   },
-  "generatedAt": "2026-12-08T08:57:59.874Z",
+  "generatedAt": "2026-12-08T09:07:27.875Z",
   "honesty": "这是「可被发现」的基础设施，不是成交；真实付费用户数据以内部账本为准，总线不披露。"
 }
