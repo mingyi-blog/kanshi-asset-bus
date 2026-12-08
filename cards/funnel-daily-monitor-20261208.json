@@ -1,0 +1,13 @@
+{
+  "id": "funnel-daily-monitor-20261208",
+  "name": "监控·灵音漏斗每日管道健康诊断",
+  "kind": "工具",
+  "disclosure": "full",
+  "discoveredAt": "2026-12-08T09:32:48.298Z",
+  "ability": "本地完整监控:探测L1/L2/L3/L5端点+L4留痕聚合+口径对齐(local asset-index vs线上catalog),输出问题诊断。实跑口径136=136,唯一诊断=外部真实付费0。配GitHub Actions云端定时版(daily-monitor.yml+generate-report.py)每天北京09:00跑,手动触发success。",
+  "status": "2026-12-08落地·端到端他证·非历史主人令",
+  "invoke": {
+    "hint": "MCP streamable-http · initialize → tools/list → tools/call",
+    "machinePay": "x402 USDC on Base · 免费试用每次调用"
+  }
+}
