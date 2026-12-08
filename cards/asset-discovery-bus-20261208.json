@@ -1,0 +1,13 @@
+{
+  "id": "asset-discovery-bus-20261208",
+  "name": "全资产发现总线·生成器",
+  "kind": "代码",
+  "disclosure": "full",
+  "discoveredAt": "2026-12-08T08:57:59.874Z",
+  "ability": "owner问查竞品渠道能否反向做成所有资产被发现的网点，选方案B落地。读asset-index真源→三档分层(full45/meta82/hidden3)→脱敏(sharecode/路径/hash/真钱口径)→生成ARD v0.91总目录+127卡片+llms.txt+前沿占位(ai-agent/erc-8004/oasf)+人读首页。纯加法不碰线上worker/402轨道。",
+  "status": "2026-12-08落盘·纯加法·非主人令",
+  "invoke": {
+    "hint": "见公开能力目录 / 真人入口页",
+    "machinePay": "x402 USDC on Base · 免费试用每次调用"
+  }
+}
