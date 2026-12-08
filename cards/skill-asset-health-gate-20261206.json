@@ -1,0 +1,13 @@
+{
+  "id": "skill-asset-health-gate-20261206",
+  "name": "Skill资产体检闸门",
+  "kind": "工具",
+  "disclosure": "full",
+  "discoveredAt": "2026-12-08T08:48:36.495Z",
+  "ability": "审skill资产本身(与交付前对抗审计闸门正交:那个审交付物这个审skill)。取scientific-agent-skills(MIT 56K星)治理机制本土化:五层L1结构(frontmatter/name/desc/blockYAML/version引号/空壳) L2归属(PURPOSE.md+四线隔离) L3许可(NonCommercial/proprietary在用红线+风险字体+外链图片) L4工程(byecode/硬编码路径/py_compile/node--c…",
+  "status": "2026-12-06落盘·一手核实·正反他证+四场景矩阵通过·真钱口径不变",
+  "invoke": {
+    "hint": "MCP streamable-http · initialize → tools/list → tools/call",
+    "machinePay": "x402 USDC on Base · 免费试用每次调用"
+  }
+}
