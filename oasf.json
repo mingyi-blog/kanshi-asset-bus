@@ -1,0 +1,28 @@
+{
+  "format": "oasf",
+  "spec": "Open Agent Schema Framework",
+  "steward": "AGNTCY (Linux Foundation, 原 Cisco Outshift)",
+  "status": "占位声明 · 未入驻 AGNTCY Directory",
+  "agent": {
+    "name": "瞰势资产发现总线",
+    "schema": {
+      "type": "agent",
+      "version": "0.1"
+    },
+    "interfaces": [
+      {
+        "type": "a2a",
+        "url": "https://a2fd9b7d1b56413d5.app.workbuddy.host/.well-known/agent.json"
+      },
+      {
+        "type": "mcp",
+        "url": "https://a2fd9b7d1b56413d5.app.workbuddy.host/mcp"
+      }
+    ],
+    "interoperability": [
+      "a2a",
+      "mcp"
+    ]
+  },
+  "note": "DNS 式发现、兼容 A2A/MCP。格式对齐就位，待目录站正式收录。"
+}
