@@ -1,0 +1,13 @@
+{
+  "id": "tier5-finance-tools",
+  "name": "Tier5财务金融计算族(10工具)",
+  "kind": "资产",
+  "disclosure": "full",
+  "discoveredAt": "2026-12-08T08:48:36.495Z",
+  "ability": "NPV/IRR/二分法/三种折旧/复利CAGR/摊还表/营业日/12项SaaS指标/ROI/WACC/回收期，纯确定性零eval；接MCP免费试用+/api/tier5/<id>402按次；Agentstack MCP 24工具榜硬信号",
+  "status": "2026-11-28上线·线上135工具真调用13/13全对",
+  "invoke": {
+    "hint": "见公开能力目录 / 真人入口页",
+    "machinePay": "x402 USDC on Base · 免费试用每次调用"
+  }
+}
