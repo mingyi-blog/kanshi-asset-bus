@@ -827,15 +827,33 @@
       "name": "知识卡·灵音竞品全景与衍生数字资产市场需求一手调研",
       "type": "application/json",
       "description": "本条目仅登记存在性；详细能力/口径不对外披露。"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/funnel-landing-builder-20261208.json",
+      "name": "生成器·漏斗L1-L5全量落地",
+      "type": "application/json",
+      "description": "读mcp_x402.py真源解析9工具+asset-index,纯加法生成funnel-dist:L2能力清单/成本对比/信任页+L3转化说明+L4留痕模块+A1-A6变现资产+B1-B3引流资产+监控+总状态。13 JSON合法,12端点线上200。"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/funnel-landing-card-20261208.json",
+      "name": "知识卡·灵音漏斗L1-L5全量落地与A6B3自制资产及每日监控",
+      "type": "application/json",
+      "description": "本条目仅登记存在性；详细能力/口径不对外披露。"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/funnel-daily-monitor-20261208.json",
+      "name": "监控·灵音漏斗每日管道健康诊断",
+      "type": "application/json",
+      "description": "本地完整监控:探测L1/L2/L3/L5端点+L4留痕聚合+口径对齐(local asset-index vs线上catalog),输出问题诊断。实跑口径136=136,唯一诊断=外部真实付费0。配GitHub Actions云端定时版(daily-monitor.yml+generate-report.py)每天北京09:00跑,手动触发success。"
     }
   ],
   "stats": {
-    "total": 136,
-    "publishedCards": 133,
-    "full": 48,
-    "metaOnly": 85,
+    "total": 139,
+    "publishedCards": 136,
+    "full": 50,
+    "metaOnly": 86,
     "hidden": 3
   },
-  "generatedAt": "2026-12-08T09:16:36.382Z",
+  "generatedAt": "2026-12-08T09:32:48.298Z",
   "honesty": "这是「可被发现」的基础设施，不是成交；真实付费用户数据以内部账本为准，总线不披露。"
 }
