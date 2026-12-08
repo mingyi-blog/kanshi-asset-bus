@@ -1,0 +1,13 @@
+{
+  "id": "tier6-scholar-tools",
+  "name": "Tier6学术文献工具族(11工具)",
+  "kind": "资产",
+  "disclosure": "full",
+  "discoveredAt": "2026-12-08T08:48:36.495Z",
+  "ability": "DOI/ISBN/ISSN/arXiv/PMID/ORCID校验+ISBN互转+六种引文格式化+参考文献抽取+BibTeX解析，纯确定性零eval；接MCP免费试用+/api/tier6/<id>402按次；Scholar Sidekick+OneCite MCP硬信号",
+  "status": "2026-11-28上线·线上11/11在线·首填文献零覆盖区",
+  "invoke": {
+    "hint": "见公开能力目录 / 真人入口页",
+    "machinePay": "x402 USDC on Base · 免费试用每次调用"
+  }
+}
