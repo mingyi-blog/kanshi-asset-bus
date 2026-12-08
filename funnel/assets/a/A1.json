@@ -1,0 +1,68 @@
+{
+  "id": "a1-compliance-script-guard-pack",
+  "name": "中文合规话术护栏规则包",
+  "price": "¥29-99/份",
+  "kind": "可售资产",
+  "line": "渠成/API网关",
+  "generatedAt": "2026-12-08T09:24:48.469Z",
+  "disclaimer": "本包只做\"帮企业不违规\"的护栏，虚构脱敏示例，不教规避监管、不含真实政策条文",
+  "industries": {
+    "金融": {
+      "banned": [
+        "保本",
+        "稳赚",
+        "无风险",
+        "包过审批"
+      ],
+      "requiredDisclosure": [
+        "本通话可能被录音",
+        "AI身份播报"
+      ],
+      "timing": [
+        "先身份核验再谈账户",
+        "先风险揭示再谈收益"
+      ]
+    },
+    "保险": {
+      "banned": [
+        "理赔一定赔",
+        "收益保证"
+      ],
+      "requiredDisclosure": [
+        "保险责任以条款为准"
+      ],
+      "timing": [
+        "先说明免责再谈保障"
+      ]
+    },
+    "教育": {
+      "banned": [
+        "包过",
+        "保分",
+        "内部指标"
+      ],
+      "requiredDisclosure": [
+        "效果因个人情况而异"
+      ],
+      "timing": [
+        "先试听再谈报名"
+      ]
+    },
+    "理疗养护": {
+      "banned": [
+        "治愈",
+        "根治",
+        "疗效保证"
+      ],
+      "requiredDisclosure": [
+        "日常养护非诊疗",
+        "身体不适请就医"
+      ],
+      "timing": [
+        "先问禁忌再谈建议"
+      ]
+    }
+  },
+  "runtime": "每条规则映射 voice_compliance_guard / script_compliance_lint 的确定性检查",
+  "honesty": "规则包是价签设计；合规需企业法务复核，本包不替代专业合规意见"
+}
