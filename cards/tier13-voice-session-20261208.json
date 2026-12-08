@@ -1,0 +1,13 @@
+{
+  "id": "tier13-voice-session-20261208",
+  "name": "Tier13语音会话编排(网关Agent可调用面)",
+  "kind": "工具",
+  "disclosure": "full",
+  "discoveredAt": "2026-12-08T08:48:36.495Z",
+  "ability": "owner要求给全世界Agent调用的有价值资产。挂进universal-asset-api网关Tier13,5工具:voice_compliance_guard(拒绝即停/诊疗BLOCKED/政策禁区)/voice_session_policy(booking/notify/support三场景)/voice_text_turn(Worker内纯JS话轮无需音频)/voice_intent_route(预约FAQ转人工拒绝)/voice_engine_route(provi…",
+  "status": "2026-12-08落盘·Tier13五工具·Agent可发现调用·19/19他证·真钱口径不变",
+  "invoke": {
+    "hint": "MCP streamable-http · initialize → tools/list → tools/call",
+    "machinePay": "x402 USDC on Base · 免费试用每次调用"
+  }
+}
