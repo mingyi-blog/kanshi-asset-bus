@@ -1,0 +1,13 @@
+{
+  "id": "beixiang-weekly-watch-20261202",
+  "name": "工具·被指向周观测脚本",
+  "kind": "工具",
+  "disclosure": "full",
+  "discoveredAt": "2026-12-08T08:48:36.495Z",
+  "ability": "Agent经济模板L6/L7的可跑量化抓手(零成本/不碰线上代码/保险库读凭据不打印)。三路取数:①/radar KV每日命中(按天趋势+均值+首末比);②AE漏斗按天(握手/看清单/真调用含自检/开票,明示toolCall含自检需看/funnel samples);③AE ua-raw去重(Node侧剔除通用客户端+自检UA)的具名探针每日数。端到端实跑7天全通:命中486→517趋势+6.4%均值546.4;具名探针109→149峰值;11-28自检灌入112调用+100…",
+  "status": "2026-12-02落盘·纯curl+node只读·端到端实跑全通·真钱口径不变",
+  "invoke": {
+    "hint": "MCP streamable-http · initialize → tools/list → tools/call",
+    "machinePay": "x402 USDC on Base · 免费试用每次调用"
+  }
+}
