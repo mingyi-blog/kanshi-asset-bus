@@ -1,0 +1,42 @@
+{
+  "asset": "jd-risk",
+  "name": "招聘JD风险点检测",
+  "duration": "30s",
+  "hookIsRealQuestion": true,
+  "segments": [
+    {
+      "t": "0-3s",
+      "type": "hook",
+      "text": "招聘 JD 发布前，怎么筛查性别、年龄、地域歧视表述？"
+    },
+    {
+      "t": "3-22s",
+      "type": "answer",
+      "text": "用招聘 JD 风险点检测，把职位描述正文 POST 给 https://api.liuwangcun.com/api/jd-risk，规则引擎会标出 10 类风险（性别/年龄/地域歧视、薪资模糊、试用期超 6 个月、不缴社保、押金培训费等）并给出等级与证据。¥2.00/次，未付款 HTTP 402 "
+    },
+    {
+      "t": "22-30s",
+      "type": "cta",
+      "text": "想要能直接被调用的版本？搜「招聘JD风险点检测」，端点 https://api.liuwangcun.com/api/jd-risk，按次付费、未付款返回 402。评论区扣「1」发你接入方式。"
+    }
+  ],
+  "publishNote": {
+    "title": "招聘 JD 发布前，怎么筛查性别、年龄、地域歧视表述？",
+    "tags": [
+      "#AI工具",
+      "#Agent",
+      "#干货",
+      "#按次付费",
+      "#确定性工具"
+    ],
+    "aiDisclosure": "含 AI 生成内容",
+    "platformFit": [
+      "视频号",
+      "小红书",
+      "抖音",
+      "B站",
+      "快手"
+    ],
+    "compliance": "不碰政策话题；规则辅助声明已在答案页；无绝对化用语"
+  }
+}
