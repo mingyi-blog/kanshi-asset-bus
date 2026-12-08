@@ -1,0 +1,13 @@
+{
+  "id": "github-actions",
+  "name": "GitHub Actions 零积分调度",
+  "kind": "通道",
+  "disclosure": "full",
+  "discoveredAt": "2026-12-08T08:48:36.495Z",
+  "ability": "每天京08:30采集/09:00造资产闭环，零积分；两条workflow已push上线(mingyi-blog/liuwangcun-mcp,main HEAD （commit）)，Actions识别2条active、手动触发HTTP204端到端他证通过",
+  "status": "2026-11-28已上线·调度真能用",
+  "invoke": {
+    "hint": "见公开能力目录 / 真人入口页",
+    "machinePay": "x402 USDC on Base · 免费试用每次调用"
+  }
+}
