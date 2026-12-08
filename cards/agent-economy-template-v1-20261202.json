@@ -1,0 +1,13 @@
+{
+  "id": "agent-economy-template-v1-20261202",
+  "name": "Agent经济模板v1·接入到增长闭环",
+  "kind": "资产",
+  "disclosure": "full",
+  "discoveredAt": "2026-12-08T08:48:36.495Z",
+  "ability": "主人授权\"把Agent经济做出模板、网铺宽厚、撞网逐日攀升、查漏补缺\"的落地产物。rule-17照抄已跑通的一源多渲骨架(agent-occupy/render.mjs:单一事实源→A2A/MCP/OpenAPI/llms/skills/投放包+verify六闸自检),补上它缺的增长闭环层。七层(L1单一事实源/L2一源多渲/L3交付自检/L4云端上线/L5被指向/L6撞网观测/L7反馈加码)+新资产接入清单(五段打勾)+撞网逐日攀升四步飞轮(加货→加指向→加回访→加码纠偏,…",
+  "status": "2026-12-02落盘·模板零成本复用·未改线上未接Key·真钱¥19.90/0-0不变",
+  "invoke": {
+    "hint": "见公开能力目录 / 真人入口页",
+    "machinePay": "x402 USDC on Base · 免费试用每次调用"
+  }
+}
