@@ -1,10 +1,10 @@
 {
   "spec": "kanshi-funnel/v1",
-  "generatedAt": "2026-12-08T09:24:48.469Z",
+  "generatedAt": "2026-12-08T09:39:08.095Z",
   "layers": {
     "L1": {
       "status": "done",
-      "note": "发现层：well-known/MCP Registry/llms.txt/136资产总线"
+      "note": "发现层：well-known/MCP Registry/llms.txt/139资产总线"
     },
     "L2": {
       "status": "done",
