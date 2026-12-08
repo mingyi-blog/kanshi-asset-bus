@@ -1,0 +1,13 @@
+{
+  "id": "funnel-landing-builder-20261208",
+  "name": "生成器·漏斗L1-L5全量落地",
+  "kind": "代码",
+  "disclosure": "full",
+  "discoveredAt": "2026-12-08T09:32:48.298Z",
+  "ability": "读mcp_x402.py真源解析9工具+asset-index,纯加法生成funnel-dist:L2能力清单/成本对比/信任页+L3转化说明+L4留痕模块+A1-A6变现资产+B1-B3引流资产+监控+总状态。13 JSON合法,12端点线上200。",
+  "status": "2026-12-08落地·owner本轮委托·非历史主人令",
+  "invoke": {
+    "hint": "见公开能力目录 / 真人入口页",
+    "machinePay": "x402 USDC on Base · 免费试用每次调用"
+  }
+}
