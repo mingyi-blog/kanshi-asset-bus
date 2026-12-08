@@ -1,0 +1,13 @@
+{
+  "id": "posture-knowledge-base-v01-skeleton-20261208",
+  "name": "坐姿养护知识库v0.1骨架",
+  "kind": "资产",
+  "disclosure": "full",
+  "discoveredAt": "2026-12-08T08:48:36.495Z",
+  "ability": "坐姿闯关王专用知识库底座,给ga verify四镜喂知识基准(没它groundTruth/coverage硬空转)。8条规则槽位(POSTURE-01~08)按Game-Anything knowledge.json五字段(id/claim/source/evidence_state/compliance_tag)搭骨架,claim全留空待主人填十年一手经验——不编医学主张(避医疗资质红线+凭证据不凭印象)。三层来源:L1主人经验+手到心安(seen)直接作决定规则/L2公开…",
+  "status": "2026-12-08 b+c落盘·骨架8槽位待主人填claim·L2四来源一手核实+2打假·未编任何养护主张·未碰支付口径·真钱¥19.90/0-0不变",
+  "invoke": {
+    "hint": "见公开能力目录 / 真人入口页",
+    "machinePay": "x402 USDC on Base · 免费试用每次调用"
+  }
+}
