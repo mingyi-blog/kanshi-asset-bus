@@ -1,0 +1,13 @@
+{
+  "id": "voice-web-ui-20261208",
+  "name": "灵音·实时语音对话网页界面",
+  "kind": "工具",
+  "disclosure": "full",
+  "discoveredAt": "2026-12-08T08:48:36.495Z",
+  "ability": "owner要求以国际水平做给全世界人用的东西。真人网页界面:极简克制设计+AI身份合规提示+实时话轮标签(已回答/继续聆听/已打断/已拦截)+音量条+拒绝即停挂断键+响应式。WS /voice/stream直连,浏览器webm录音服务端ffmpeg转16k wav。他证:playwright用系统chrome真实渲染,console 0错误,AI身份播报气泡正确渲染;抓出并修复const empty赋值真bug(TShe证逼出);chromium无头截图验收专业质感",
+  "status": "2026-12-08落盘·国际水平UI·真实渲染验收·真bug已修",
+  "invoke": {
+    "hint": "MCP streamable-http · initialize → tools/list → tools/call",
+    "machinePay": "x402 USDC on Base · 免费试用每次调用"
+  }
+}
