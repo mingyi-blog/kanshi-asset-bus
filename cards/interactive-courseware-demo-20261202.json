@@ -1,0 +1,13 @@
+{
+  "id": "interactive-courseware-demo-20261202",
+  "name": "确定性互动课件引擎·本地demo(OpenMAIC B案实证)",
+  "kind": "工具",
+  "disclosure": "full",
+  "discoveredAt": "2026-12-08T08:48:36.495Z",
+  "ability": "用户拍板B后落地的技术原型：借鉴OpenMAIC方法论骨架(大纲→场景两阶段+课堂动作DSL六类场景)但零LLM内容固定；engine.py用PIL确定性渲染6页横版PNG(复用映序配色/Noto OFL)+edge-tts6句音频+打包单文件HTML(766KB内嵌6图6音0外链断网可播，翻页/键盘/#N直达/朗读/答题对错反馈全实现)；3张headless截图他证(首屏/答题页/点击四分之一后绿色高亮+✅解析)；修edge-tts限流挂起→每句15s超时+缓存+.skip…",
+  "status": "2026-12-02跑通实证·¥0零LLM零积分·未上线·真钱¥19.90/0-0不变",
+  "invoke": {
+    "hint": "MCP streamable-http · initialize → tools/list → tools/call",
+    "machinePay": "x402 USDC on Base · 免费试用每次调用"
+  }
+}
