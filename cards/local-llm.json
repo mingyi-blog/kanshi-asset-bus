@@ -1,0 +1,13 @@
+{
+  "id": "local-llm",
+  "name": "本地模型引擎",
+  "kind": "通道",
+  "disclosure": "full",
+  "discoveredAt": "2026-12-08T08:48:36.495Z",
+  "ability": "Qwen2.5-3B-Q4_K_M GGUF + llama.cpp 本地推理：--judge判断层(标题党/决策辅助) / --forge·--prompt生产层(内容初稿/出图prompt) / --serve起OpenAI兼容API供线上共用。8G cgroup限8线程(实测5倍提速)，零积分零成本，非网眼",
+  "status": "2026-11-28装好实跑·判断2例+生产2例+API全通",
+  "invoke": {
+    "hint": "见公开能力目录 / 真人入口页",
+    "machinePay": "x402 USDC on Base · 免费试用每次调用"
+  }
+}
