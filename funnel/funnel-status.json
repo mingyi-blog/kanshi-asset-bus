@@ -1,0 +1,79 @@
+{
+  "spec": "kanshi-funnel/v1",
+  "generatedAt": "2026-12-08T09:24:48.469Z",
+  "layers": {
+    "L1": {
+      "status": "done",
+      "note": "发现层：well-known/MCP Registry/llms.txt/136资产总线"
+    },
+    "L2": {
+      "status": "done",
+      "note": "信任层：9工具能力清单+schema+成本对比+五判据页"
+    },
+    "L3": {
+      "status": "done",
+      "note": "转化层：L0免费→付费墙402→x402结算(mock)链路说明+真端点"
+    },
+    "L4": {
+      "status": "built-minimal",
+      "note": "留存层：本地留痕+渠道归因+复购钩子最小实现；运行时接线上需重发布(O11本轮不动)"
+    },
+    "L5": {
+      "status": "done",
+      "note": "内容层：8资产25问句AEO答案页+脚本（上轮已上线）+B2/B3新增内容"
+    }
+  },
+  "assets": {
+    "A": [
+      {
+        "id": "a1-compliance-script-guard-pack",
+        "name": "中文合规话术护栏规则包",
+        "price": "¥29-99/份"
+      },
+      {
+        "id": "a2-realtime-circuit-breaker",
+        "name": "违规话术实时熔断决策器",
+        "price": "按决策 ¥0.39"
+      },
+      {
+        "id": "a3-agent-compliance-selfcheck",
+        "name": "语音Agent合规自检工具",
+        "price": "按次 ¥0.59"
+      },
+      {
+        "id": "a4-regulated-system-prompt-pack",
+        "name": "合规话术 system prompt 模板包",
+        "price": "$15-49 / ¥29-99"
+      },
+      {
+        "id": "a5-audit-evidence-generator",
+        "name": "合规审计证据包生成器",
+        "price": "按次（价签）"
+      },
+      {
+        "id": "a6-turn-taking-engine",
+        "name": "中文判停策略引擎",
+        "price": "按次（价签）"
+      }
+    ],
+    "B": [
+      {
+        "id": "b1-aeo-answers",
+        "name": "AEO答案页+短视频脚本",
+        "price": "已上线（上轮）"
+      },
+      {
+        "id": "b2-compliance-checklist-free",
+        "name": "AI语音合规自检清单（免费版）",
+        "price": "免费·钩子"
+      },
+      {
+        "id": "b3-violation-case-library",
+        "name": "中文违规话术案例库（脱敏）",
+        "price": "内容引流"
+      }
+    ]
+  },
+  "monitor": "monitor/funnel-monitor.py（每日管道健康诊断）",
+  "honesty": "L1-L5管道修通≠收益到账；外部付费用户仍0，第一笔真成交是唯一硬缺口；价格是价签非实收"
+}
