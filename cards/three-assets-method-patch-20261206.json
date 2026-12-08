@@ -1,0 +1,13 @@
+{
+  "id": "three-assets-method-patch-20261206",
+  "name": "三资产补方法·鹰眼双信号闸+资源雷达快照趋势+全网扫描排fork",
+  "kind": "工具",
+  "disclosure": "full",
+  "discoveredAt": "2026-12-08T08:48:36.495Z",
+  "ability": "用户令把ARS榜单三方法各补进鹰眼/资源雷达/全网扫描一处。①鹰眼eagle-eye.mjs真代码:radarScan加dualSignalGate(需求词AND场景信号,纯加法附加dualSignal字段不改原共振结果),修中文\\b词边界无效坑(中文裸写英文才带\\b);正反面he2过(双场景→高置信/纯泛词→疑误报),demo打分未破坏,selftest10/11失败与本改动无关(它import intel-core/teardown-core不碰eagle-eye,是既有…",
+  "status": "2026-12-06落盘·用户令·三资产各补一条纯加法·正反面他证·真钱口径不变",
+  "invoke": {
+    "hint": "MCP streamable-http · initialize → tools/list → tools/call",
+    "machinePay": "x402 USDC on Base · 免费试用每次调用"
+  }
+}
