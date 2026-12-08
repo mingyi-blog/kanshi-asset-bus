@@ -1,0 +1,13 @@
+{
+  "id": "turn-engine-asset-card-20261208",
+  "name": "资产卡·话轮引擎",
+  "kind": "资产",
+  "disclosure": "full",
+  "discoveredAt": "2026-12-08T08:48:36.495Z",
+  "ability": "渠成线话轮引擎资产指示卡:定位/归属/形态/支付产品(Machine Pay 402,x402待配置不虚报)/6工具清单/技术路线(只取LiveKit思路不碰受限权重,HF不可达走零权重)/独立APPID复用/合规红线(不碰诊疗)/关联卡片",
+  "status": "2026-12-08落盘·渠成线资产卡·真钱口径不变",
+  "invoke": {
+    "hint": "见公开能力目录 / 真人入口页",
+    "machinePay": "x402 USDC on Base · 免费试用每次调用"
+  }
+}
