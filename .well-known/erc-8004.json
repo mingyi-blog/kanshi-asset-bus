@@ -1,0 +1,12 @@
+{
+  "format": "erc-8004-registration-intent",
+  "version": "v0.1",
+  "chain": "base-mainnet",
+  "status": "预留声明 · 未上链（不假装已注册；实测链上仅3-15%有有效端点）",
+  "identityIntent": {
+    "name": "瞰势资产发现总线",
+    "domain": "mingyi-blog.github.io",
+    "namespace": "com.liuwangcun"
+  },
+  "note": "ERC-8004 把身份/声誉/验证放链上。当前只声明命名空间与意图，待真有链上身份与有效端点再补 registration file。"
+}
