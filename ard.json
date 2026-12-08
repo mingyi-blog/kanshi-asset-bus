@@ -821,15 +821,21 @@
       "name": "知识卡·发现转变现五层漏斗与L5内容放大层",
       "type": "application/json",
       "description": "本条目仅登记存在性；详细能力/口径不对外披露。"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/lingyin-competitor-landscape-card-20261208.json",
+      "name": "知识卡·灵音竞品全景与衍生数字资产市场需求一手调研",
+      "type": "application/json",
+      "description": "本条目仅登记存在性；详细能力/口径不对外披露。"
     }
   ],
   "stats": {
-    "total": 135,
-    "publishedCards": 132,
+    "total": 136,
+    "publishedCards": 133,
     "full": 48,
-    "metaOnly": 84,
+    "metaOnly": 85,
     "hidden": 3
   },
-  "generatedAt": "2026-12-08T09:07:27.875Z",
+  "generatedAt": "2026-12-08T09:16:36.382Z",
   "honesty": "这是「可被发现」的基础设施，不是成交；真实付费用户数据以内部账本为准，总线不披露。"
 }
