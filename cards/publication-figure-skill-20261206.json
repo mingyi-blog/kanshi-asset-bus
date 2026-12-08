@@ -1,0 +1,13 @@
+{
+  "id": "publication-figure-skill-20261206",
+  "name": "商用出版级图表skill(设计接单线)",
+  "kind": "工具",
+  "disclosure": "full",
+  "discoveredAt": "2026-12-08T08:48:36.495Z",
+  "ability": "完全自研的出版级图表产能工具,思想借鉴figures4papers把审美写成规范但色板/代码/模板/示例全原创,一个字节不碰CC BY-NC素材,字体只用Noto Sans CJK(SIL OFL可商用)。6助手函数make_bar/make_trend/make_radar/make_3d_sphere/make_concept/finalize_figure(PNG+PDF双导出)。端到端他证:中文不乱码字号三级留白足色板干净已目视验图。文件:SKILL.md+PURPO…",
+  "status": "2026-12-06落盘·设计接单线·全自研零侵权·端到端他证通过·真钱口径不变",
+  "invoke": {
+    "hint": "MCP streamable-http · initialize → tools/list → tools/call",
+    "machinePay": "x402 USDC on Base · 免费试用每次调用"
+  }
+}
