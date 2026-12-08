@@ -1,0 +1,13 @@
+{
+  "id": "voice-discovery-layer-20261208",
+  "name": "灵音·流量入口发现协议层(让人/Agent自动发现)",
+  "kind": "工具",
+  "disclosure": "full",
+  "discoveredAt": "2026-12-08T08:48:36.495Z",
+  "ability": "owner说让人看见和第一笔真成交最重要,把流量入口用技术做好。纯加法新模块注册5端点:/agent-card.json(A2A风格卡片9skills+定价+合规+realPaidUsers0诚实) /.well-known/agent-card.json(标准发现路径) /llms.txt(LLM可读摘要) /openapi.json(3.1/13paths) /discovery(人读说明页)。一手调研目录站:x402scan有Add your API自助入口需域名验证、…",
+  "status": "2026-12-08落盘·5发现端点+提交就绪包·线上全通·真钱口径付费0不变",
+  "invoke": {
+    "hint": "MCP streamable-http · initialize → tools/list → tools/call",
+    "machinePay": "x402 USDC on Base · 免费试用每次调用"
+  }
+}
