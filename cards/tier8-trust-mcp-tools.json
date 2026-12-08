@@ -1,0 +1,13 @@
+{
+  "id": "tier8-trust-mcp-tools",
+  "name": "Tier8信任与智能体协议族(9工具)",
+  "kind": "资产",
+  "disclosure": "full",
+  "discoveredAt": "2026-12-08T08:48:36.495Z",
+  "ability": "小精灵v2挖出的7盲区补齐+发现即执行示范：从MCP协议/钱包/信任信誉/直播视频/状态存储/网络代理/任务担保七方向萃取9个确定性工具——MCP清单校验/JSON-RPC2.0校验/地址族识别/信任声明校验/加权信誉分/SRT-VTT时间轴/状态机查表/代理解析+PRIVATE_HOST/担保条款校验；零eval零私钥零联网不碰真钱；接MCP免费试用+/api/tier8/<id>402按次",
+  "status": "2026-11-29上线universal （commit）·工具→153/tools154·本地49+24全绿·线上9工具全在线真调用对·小精灵盲区5→0(全补完)·别名归一payment→pay·反向验证新信号仍能挖出",
+  "invoke": {
+    "hint": "见公开能力目录 / 真人入口页",
+    "machinePay": "x402 USDC on Base · 免费试用每次调用"
+  }
+}
