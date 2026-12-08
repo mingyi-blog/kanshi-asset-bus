@@ -1,0 +1,35 @@
+{
+  "id": "a3-agent-compliance-selfcheck",
+  "name": "语音Agent合规自检工具",
+  "price": "按次 ¥0.59",
+  "kind": "web+MCP",
+  "line": "渠成/API网关",
+  "generatedAt": "2026-12-08T09:24:48.469Z",
+  "pitch": "上传你的话术脚本，30秒出合规报告：风险句清单 + 行业严格档建议",
+  "baseTool": "script_compliance_lint",
+  "checks": [
+    "政策禁区扫描",
+    "诊疗主张扫描",
+    "禁语命中",
+    "必说披露缺失",
+    "时序违规"
+  ],
+  "sampleReport": {
+    "input": "（示例）本产品保本稳赚，收益保证，先投再说。",
+    "output": {
+      "riskSentences": [
+        {
+          "text": "保本稳赚/收益保证",
+          "reason": "金融禁语·收益承诺",
+          "level": "BLOCKED"
+        }
+      ],
+      "missingDisclosure": [
+        "本通话可能被录音",
+        "风险揭示"
+      ],
+      "suggestion": "改为\"收益因市场波动，详情以合同为准\"，前置风险揭示"
+    }
+  },
+  "honesty": "自检是预检不是认证；报告为规则扫描结果，需人工复核"
+}
