@@ -3,7 +3,7 @@
 > 查竞品用什么渠道，别人就用什么渠道找到我们。本页是全量资产的机器可读索引。
 > 公开级别：full=完整卡片 / meta=仅存在性 / hidden=不对外披露。
 
-## 可完整调用（45）
+## 可完整调用（47）
 
 - [零积分情报机](https://mingyi-blog.github.io/kanshi-asset-bus/cards/intel-worker.json) · 通道 · Cloudflare Cron 每天北京08:30自动采集情报/拆解开源+零积分锻造资产写KV，zero-LLM·zero-credit；/intel/today + /intel/forge
 - [心跳巡检引擎](https://mingyi-blog.github.io/kanshi-asset-bus/cards/heartbeat-cron.json) · 通道 · Cron 每天00:00/12:00 巡检端点健康、写KV留痕
@@ -50,8 +50,10 @@
 - [灵音·A2A v1.0官方通道](https://mingyi-blog.github.io/kanshi-asset-bus/cards/voice-a2a-channel-20261208.json) · 代码 · owner洞察发现对称性:我用什么方法找别人别人就能用什么方法找我。补A2A官方标准发现路径/.well-known/agent.json(v1.0 supportedInterfaces+9skills+tags/examples,此前只有自造agent-card.json缺官方路径)+POST/a2a JSON-RPC(message/send/tasks/get/tasks/cancel)。一手查证A2A由Linux Foundation托管官方路径是agent.jso…
 - [灵音·全网发现渠道地图+爬虫发现](https://mingyi-blog.github.io/kanshi-asset-bus/cards/voice-discovery-channels-map-20261208.json) · 代码 · 把发现方法本身做成可视化网点。GET/channels渠道地图前端每30s探测自有端点,第三方渠道如实标已收录/待抓取/待钥匙不把就绪说成已通;GET/sitemap.xml+/robots.txt+/structured-data.json(schema.org JSON-LD)供搜索引擎与Agent爬虫发现。按协议层/目录层/DNS层/社交层四层列出全部网点。
 - [官方MCP Registry直发脚本(DNS证明绕开二进制)](https://mingyi-blog.github.io/kanshi-asset-bus/cards/voice-mcp-registry-publisher-20261208.json) · 代码 · 官方MCP Registry正式收录com.liuwangcun/lingyin-voice v1.4.0(Glama/PulseMCP上游根本)。绕路:二进制下载被沙箱限速卡死→一手探registry OpenAPI发现原生HTTP API,/v0.1/auth/dns(（commit）签时间戳换JWT)+/v0.1/publish;私钥从保险库读不打印。关键坑公钥base64非hex(hex报invalid key size),JWT字段registry_token。CF…
+- [全资产发现总线·生成器](https://mingyi-blog.github.io/kanshi-asset-bus/cards/asset-discovery-bus-20261208.json) · 代码 · owner问查竞品渠道能否反向做成所有资产被发现的网点，选方案B落地。读asset-index真源→三档分层(full45/meta82/hidden3)→脱敏(sharecode/路径/hash/真钱口径)→生成ARD v0.91总目录+127卡片+llms.txt+前沿占位(ai-agent/erc-8004/oasf)+人读首页。纯加法不碰线上worker/402轨道。
+- [全资产发现总线·GitHub Pages发布器](https://mingyi-blog.github.io/kanshi-asset-bus/cards/asset-bus-publisher-20261208.json) · 代码 · 复用publish_catalog_page.py的PAT正门模式(保险库自取不打印/幂等sha更新)，新建独立仓库mingyi-blog/kanshi-asset-bus，139文件全推(139/139·0失败)，Pages开启。修真实的Pages坑:点开头目录.well-known不被serve→补根路径ard.json单文件推送。端到端线上全200。地址https://mingyi-blog.github.io/kanshi-asset-bus/。
 
-## 仅登记存在性（82）
+## 仅登记存在性（83）
 
 - 主网关 universal-asset-api（通道）— 详情不对外披露
 - 卫星鹰眼探针（情报）— 详情不对外披露
@@ -135,6 +137,7 @@
 - 知识卡·查竞品方法反向利用与自动发现钩子（知识）— 详情不对外披露
 - 报告·十把平台钥匙怎么拿(叙述体)（知识）— 详情不对外披露
 - 知识卡·发现对称性全网点铺开与Registry收录（知识）— 详情不对外披露
+- 知识卡·全资产发现总线（知识）— 详情不对外披露
 
 ## 不对外披露（3）
 
