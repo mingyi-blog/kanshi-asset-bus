@@ -3,7 +3,7 @@
 > 查竞品用什么渠道，别人就用什么渠道找到我们。本页是全量资产的机器可读索引。
 > 公开级别：full=完整卡片 / meta=仅存在性 / hidden=不对外披露。
 
-## 可完整调用（47）
+## 可完整调用（48）
 
 - [零积分情报机](https://mingyi-blog.github.io/kanshi-asset-bus/cards/intel-worker.json) · 通道 · Cloudflare Cron 每天北京08:30自动采集情报/拆解开源+零积分锻造资产写KV，zero-LLM·zero-credit；/intel/today + /intel/forge
 - [心跳巡检引擎](https://mingyi-blog.github.io/kanshi-asset-bus/cards/heartbeat-cron.json) · 通道 · Cron 每天00:00/12:00 巡检端点健康、写KV留痕
@@ -52,8 +52,9 @@
 - [官方MCP Registry直发脚本(DNS证明绕开二进制)](https://mingyi-blog.github.io/kanshi-asset-bus/cards/voice-mcp-registry-publisher-20261208.json) · 代码 · 官方MCP Registry正式收录com.liuwangcun/lingyin-voice v1.4.0(Glama/PulseMCP上游根本)。绕路:二进制下载被沙箱限速卡死→一手探registry OpenAPI发现原生HTTP API,/v0.1/auth/dns(（commit）签时间戳换JWT)+/v0.1/publish;私钥从保险库读不打印。关键坑公钥base64非hex(hex报invalid key size),JWT字段registry_token。CF…
 - [全资产发现总线·生成器](https://mingyi-blog.github.io/kanshi-asset-bus/cards/asset-discovery-bus-20261208.json) · 代码 · owner问查竞品渠道能否反向做成所有资产被发现的网点，选方案B落地。读asset-index真源→三档分层(full45/meta82/hidden3)→脱敏(sharecode/路径/hash/真钱口径)→生成ARD v0.91总目录+127卡片+llms.txt+前沿占位(ai-agent/erc-8004/oasf)+人读首页。纯加法不碰线上worker/402轨道。
 - [全资产发现总线·GitHub Pages发布器](https://mingyi-blog.github.io/kanshi-asset-bus/cards/asset-bus-publisher-20261208.json) · 代码 · 复用publish_catalog_page.py的PAT正门模式(保险库自取不打印/幂等sha更新)，新建独立仓库mingyi-blog/kanshi-asset-bus，139文件全推(139/139·0失败)，Pages开启。修真实的Pages坑:点开头目录.well-known不被serve→补根路径ard.json单文件推送。端到端线上全200。地址https://mingyi-blog.github.io/kanshi-asset-bus/。
+- [L5内容放大层·AEO答案页+短视频脚本生成器](https://mingyi-blog.github.io/kanshi-asset-bus/cards/aeo-content-funnel-20261208.json) · 代码 · owner问发现对称性怎么变成盈利模式,逆言钉死三断点(被搜到≠被选中≠付费),拍板A补L5内容放大层。只读QUERY_INTENTS真问句(8资产25问句·市场实搜)不编造→AEO答案页(问句h2+前置答案+FAQPage JSON-LD)+30秒短视频脚本(真问句钩子+CTA)→26文件推到asset-bus的aeo/子目录。端到端抓修3字段bug(端点域名/price对象/CTA)。内容≠发布≠成交,投递留本机O10。
 
-## 仅登记存在性（83）
+## 仅登记存在性（84）
 
 - 主网关 universal-asset-api（通道）— 详情不对外披露
 - 卫星鹰眼探针（情报）— 详情不对外披露
@@ -138,6 +139,7 @@
 - 报告·十把平台钥匙怎么拿(叙述体)（知识）— 详情不对外披露
 - 知识卡·发现对称性全网点铺开与Registry收录（知识）— 详情不对外披露
 - 知识卡·全资产发现总线（知识）— 详情不对外披露
+- 知识卡·发现转变现五层漏斗与L5内容放大层（知识）— 详情不对外披露
 
 ## 不对外披露（3）
 
