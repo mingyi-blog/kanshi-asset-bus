@@ -1,0 +1,42 @@
+{
+  "asset": "contract-risk",
+  "name": "合同风险点检测",
+  "duration": "30s",
+  "hookIsRealQuestion": true,
+  "segments": [
+    {
+      "t": "0-3s",
+      "type": "hook",
+      "text": "合同里的无限责任、自动续约条款，怎么在签字前自动预检？"
+    },
+    {
+      "t": "3-22s",
+      "type": "answer",
+      "text": "用合同风险点检测的规则引擎，把合同正文 POST 给 https://api.liuwangcun.com/api/contract-risk，会标出 13 类隐藏风险条款（无限责任、单方解除权、自动续约、违约金过高、管辖不利等）并给出高/中等级与证据片段。¥2.00/次，未付款返回 HTTP 40"
+    },
+    {
+      "t": "22-30s",
+      "type": "cta",
+      "text": "想要能直接被调用的版本？搜「合同风险点检测」，端点 https://api.liuwangcun.com/api/contract-risk，按次付费、未付款返回 402。评论区扣「1」发你接入方式。"
+    }
+  ],
+  "publishNote": {
+    "title": "合同里的无限责任、自动续约条款，怎么在签字前自动预检？",
+    "tags": [
+      "#AI工具",
+      "#Agent",
+      "#干货",
+      "#按次付费",
+      "#确定性工具"
+    ],
+    "aiDisclosure": "含 AI 生成内容",
+    "platformFit": [
+      "视频号",
+      "小红书",
+      "抖音",
+      "B站",
+      "快手"
+    ],
+    "compliance": "不碰政策话题；规则辅助声明已在答案页；无绝对化用语"
+  }
+}
