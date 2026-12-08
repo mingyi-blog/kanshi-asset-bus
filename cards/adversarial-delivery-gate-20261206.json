@@ -1,0 +1,13 @@
+{
+  "id": "adversarial-delivery-gate-20261206",
+  "name": "交付前对抗审计闸门",
+  "kind": "工具",
+  "disclosure": "full",
+  "discoveredAt": "2026-12-08T08:48:36.495Z",
+  "ability": "吸收ARIS(wanshuiyin/MIT/20k★)四条逐字铁律落地:执行者不自审/评审只读原始文件/5层审计链/6态裁决硬闸。本土化5层(L1证据/L2口径/L3合规/L4归因/L5反私审)+6态(PASS/WARN/FAIL/BLOCKED/ERROR/NOT_APPLICABLE)+硬gate(任一FAIL/BLOCKED拒放行exit1)+反重复账本(同类3+提醒)。复用现成local-llm.py本地GGUF当独立判断层,零成本零Key零线上改动。用法:全量=py…",
+  "status": "2026-12-06用户拍板B+C实装·正反面他证通过·SOP已落盘·加AERS重算提示纯加法·2026-12-08加Game-Anything捷径检测纯加法·真钱¥19.90/0-0不变",
+  "invoke": {
+    "hint": "MCP streamable-http · initialize → tools/list → tools/call",
+    "machinePay": "x402 USDC on Base · 免费试用每次调用"
+  }
+}
