@@ -54,7 +54,7 @@
 - [全资产发现总线·GitHub Pages发布器](https://mingyi-blog.github.io/kanshi-asset-bus/cards/asset-bus-publisher-20261208.json) · 代码 · 复用publish_catalog_page.py的PAT正门模式(保险库自取不打印/幂等sha更新)，新建独立仓库mingyi-blog/kanshi-asset-bus，139文件全推(139/139·0失败)，Pages开启。修真实的Pages坑:点开头目录.well-known不被serve→补根路径ard.json单文件推送。端到端线上全200。地址https://mingyi-blog.github.io/kanshi-asset-bus/。
 - [L5内容放大层·AEO答案页+短视频脚本生成器](https://mingyi-blog.github.io/kanshi-asset-bus/cards/aeo-content-funnel-20261208.json) · 代码 · owner问发现对称性怎么变成盈利模式,逆言钉死三断点(被搜到≠被选中≠付费),拍板A补L5内容放大层。只读QUERY_INTENTS真问句(8资产25问句·市场实搜)不编造→AEO答案页(问句h2+前置答案+FAQPage JSON-LD)+30秒短视频脚本(真问句钩子+CTA)→26文件推到asset-bus的aeo/子目录。端到端抓修3字段bug(端点域名/price对象/CTA)。内容≠发布≠成交,投递留本机O10。
 
-## 仅登记存在性（84）
+## 仅登记存在性（85）
 
 - 主网关 universal-asset-api（通道）— 详情不对外披露
 - 卫星鹰眼探针（情报）— 详情不对外披露
@@ -140,6 +140,7 @@
 - 知识卡·发现对称性全网点铺开与Registry收录（知识）— 详情不对外披露
 - 知识卡·全资产发现总线（知识）— 详情不对外披露
 - 知识卡·发现转变现五层漏斗与L5内容放大层（知识）— 详情不对外披露
+- 知识卡·灵音竞品全景与衍生数字资产市场需求一手调研（知识）— 详情不对外披露
 
 ## 不对外披露（3）
 
