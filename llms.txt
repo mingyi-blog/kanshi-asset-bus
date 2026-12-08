@@ -3,7 +3,7 @@
 > 查竞品用什么渠道，别人就用什么渠道找到我们。本页是全量资产的机器可读索引。
 > 公开级别：full=完整卡片 / meta=仅存在性 / hidden=不对外披露。
 
-## 可完整调用（48）
+## 可完整调用（50）
 
 - [零积分情报机](https://mingyi-blog.github.io/kanshi-asset-bus/cards/intel-worker.json) · 通道 · Cloudflare Cron 每天北京08:30自动采集情报/拆解开源+零积分锻造资产写KV，zero-LLM·zero-credit；/intel/today + /intel/forge
 - [心跳巡检引擎](https://mingyi-blog.github.io/kanshi-asset-bus/cards/heartbeat-cron.json) · 通道 · Cron 每天00:00/12:00 巡检端点健康、写KV留痕
@@ -53,8 +53,10 @@
 - [全资产发现总线·生成器](https://mingyi-blog.github.io/kanshi-asset-bus/cards/asset-discovery-bus-20261208.json) · 代码 · owner问查竞品渠道能否反向做成所有资产被发现的网点，选方案B落地。读asset-index真源→三档分层(full45/meta82/hidden3)→脱敏(sharecode/路径/hash/真钱口径)→生成ARD v0.91总目录+127卡片+llms.txt+前沿占位(ai-agent/erc-8004/oasf)+人读首页。纯加法不碰线上worker/402轨道。
 - [全资产发现总线·GitHub Pages发布器](https://mingyi-blog.github.io/kanshi-asset-bus/cards/asset-bus-publisher-20261208.json) · 代码 · 复用publish_catalog_page.py的PAT正门模式(保险库自取不打印/幂等sha更新)，新建独立仓库mingyi-blog/kanshi-asset-bus，139文件全推(139/139·0失败)，Pages开启。修真实的Pages坑:点开头目录.well-known不被serve→补根路径ard.json单文件推送。端到端线上全200。地址https://mingyi-blog.github.io/kanshi-asset-bus/。
 - [L5内容放大层·AEO答案页+短视频脚本生成器](https://mingyi-blog.github.io/kanshi-asset-bus/cards/aeo-content-funnel-20261208.json) · 代码 · owner问发现对称性怎么变成盈利模式,逆言钉死三断点(被搜到≠被选中≠付费),拍板A补L5内容放大层。只读QUERY_INTENTS真问句(8资产25问句·市场实搜)不编造→AEO答案页(问句h2+前置答案+FAQPage JSON-LD)+30秒短视频脚本(真问句钩子+CTA)→26文件推到asset-bus的aeo/子目录。端到端抓修3字段bug(端点域名/price对象/CTA)。内容≠发布≠成交,投递留本机O10。
+- [生成器·漏斗L1-L5全量落地](https://mingyi-blog.github.io/kanshi-asset-bus/cards/funnel-landing-builder-20261208.json) · 代码 · 读mcp_x402.py真源解析9工具+asset-index,纯加法生成funnel-dist:L2能力清单/成本对比/信任页+L3转化说明+L4留痕模块+A1-A6变现资产+B1-B3引流资产+监控+总状态。13 JSON合法,12端点线上200。
+- [监控·灵音漏斗每日管道健康诊断](https://mingyi-blog.github.io/kanshi-asset-bus/cards/funnel-daily-monitor-20261208.json) · 工具 · 本地完整监控:探测L1/L2/L3/L5端点+L4留痕聚合+口径对齐(local asset-index vs线上catalog),输出问题诊断。实跑口径136=136,唯一诊断=外部真实付费0。配GitHub Actions云端定时版(daily-monitor.yml+generate-report.py)每天北京09:00跑,手动触发success。
 
-## 仅登记存在性（85）
+## 仅登记存在性（86）
 
 - 主网关 universal-asset-api（通道）— 详情不对外披露
 - 卫星鹰眼探针（情报）— 详情不对外披露
@@ -141,6 +143,7 @@
 - 知识卡·全资产发现总线（知识）— 详情不对外披露
 - 知识卡·发现转变现五层漏斗与L5内容放大层（知识）— 详情不对外披露
 - 知识卡·灵音竞品全景与衍生数字资产市场需求一手调研（知识）— 详情不对外披露
+- 知识卡·灵音漏斗L1-L5全量落地与A6B3自制资产及每日监控（知识）— 详情不对外披露
 
 ## 不对外披露（3）
 
