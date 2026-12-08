@@ -1,0 +1,13 @@
+{
+  "id": "topic-fuel-library-20261206",
+  "name": "选题燃料库·撞网情报转视频号选题",
+  "kind": "工具",
+  "disclosure": "full",
+  "discoveredAt": "2026-12-08T08:48:36.495Z",
+  "ability": "把线上情报转成视频号选题燃料,补上asset-index里缺失的\"情报→选题\"沉淀环节(82项里原无任何选题/燃料资产)。三路只读公开源:/radar撞网探针+/funnel漏斗断点+/heartbeat/sprite.json早报盲区眼界外。四类燃料:具名探针(谁在撞网)/漏斗断点(177工具被翻牌没人用)/早报盲区(先打假再吸收)/眼界外新品类(网宽厚不乱追)。口径红线内置:自检UA剔除/通用客户端curl-python浏览器剔除/同机器人多版本合并计数(histor0.…",
+  "status": "2026-12-06落盘·用户令把不足搞掉·端到端他证通过·真钱¥19.90/0-0不变",
+  "invoke": {
+    "hint": "MCP streamable-http · initialize → tools/list → tools/call",
+    "machinePay": "x402 USDC on Base · 免费试用每次调用"
+  }
+}
