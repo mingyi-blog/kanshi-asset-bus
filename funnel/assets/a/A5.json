@@ -1,0 +1,40 @@
+{
+  "id": "a5-audit-evidence-generator",
+  "name": "合规审计证据包生成器",
+  "price": "按次（价签）",
+  "kind": "MCP工具扩展",
+  "line": "渠成/API网关",
+  "generatedAt": "2026-12-08T09:24:48.469Z",
+  "principle": "提示词是计划，被评估的通话才是证据",
+  "evidenceFields": [
+    "转写跨度(transcript span)",
+    "音频指针(audio pointer)",
+    "策略版本(policy version)",
+    "评估器结果",
+    "复核决定",
+    "修复状态"
+  ],
+  "obligationMatrix": {
+    "requiredDisclosure": {
+      "check": "exact/near-exact",
+      "evidence": "transcript span + timestamp",
+      "failsWhen": "缺失/过晚/实质改写"
+    },
+    "identityStep": {
+      "check": "ordered workflow",
+      "evidence": "verification event + answer span",
+      "failsWhen": "账户信息先于核验"
+    },
+    "prohibitedStatement": {
+      "check": "semantic",
+      "evidence": "span + evaluator rationale",
+      "failsWhen": "暗示保证结果"
+    },
+    "escalation": {
+      "check": "classification + handoff",
+      "evidence": "trigger span + escalation record",
+      "failsWhen": "本应转人工却继续"
+    }
+  },
+  "honesty": "证据包结构参考公开方法论；本地生成≠监管认可，需接入真实审计流程"
+}
