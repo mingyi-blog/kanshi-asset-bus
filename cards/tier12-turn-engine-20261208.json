@@ -1,0 +1,13 @@
+{
+  "id": "tier12-turn-engine-20261208",
+  "name": "话轮引擎Tier12(源码+闭环)",
+  "kind": "资产",
+  "disclosure": "full",
+  "discoveredAt": "2026-12-08T08:48:36.495Z",
+  "ability": "咱独有数字资产核心:取LiveKit话轮三层思路用零权重中文规则自研,避开其受限判停权重。6工具:turn_decide(接话/继续等/判停,三旋钮+中文续说/悬停/数字串规则)/cn_turn_signals(话轮信号扫描)/barge_in_judge(附和pause2秒恢复vs真打断cancel)/speech_queue(interrupt>answer>tool>proactive单声音仲裁)/turn_config(三场景起步参数)/script_pack_lin…",
+  "status": "2026-12-08落盘·端到端24/24+回归26/26·全自动闭环跑通(2上架1红线拦截)·真钱口径不变",
+  "invoke": {
+    "hint": "见公开能力目录 / 真人入口页",
+    "machinePay": "x402 USDC on Base · 免费试用每次调用"
+  }
+}
