@@ -1,0 +1,13 @@
+{
+  "id": "voice-pricing-page-20261208",
+  "name": "灵音·定价与接入页(真人+Agent)",
+  "kind": "工具",
+  "disclosure": "full",
+  "discoveredAt": "2026-12-08T08:48:36.495Z",
+  "ability": "owner要求用技术解决如何收费/如何让Agent与真人用。独立定价页沿用GUI设计语言:三层漏斗(L0免费引流/L1按决策¥0.29-0.69每次/L2自建零订阅);竞品收费对比表(Retell/Vapi/Bland/ElevenLabs按分钟+隐藏成本,咱按决策、合规零加价);真人开麦/Agent MCP/生产HTTP-x402三接入示例;成本对照估算器(本地真跑1000分钟¥936vs¥590、5000分钟¥4680vs¥2950)。server.py加/pricing…",
+  "status": "2026-12-08发布上线·定价页真实渲染验收·估算器JS他证·真钱口径不变",
+  "invoke": {
+    "hint": "MCP streamable-http · initialize → tools/list → tools/call",
+    "machinePay": "x402 USDC on Base · 免费试用每次调用"
+  }
+}
