@@ -1,0 +1,42 @@
+{
+  "asset": "hanjing",
+  "name": "汉字镜·中文文本精修",
+  "duration": "30s",
+  "hookIsRealQuestion": true,
+  "segments": [
+    {
+      "t": "0-3s",
+      "type": "hook",
+      "text": "发票金额转中文大写，怎么保证一字不差？"
+    },
+    {
+      "t": "3-22s",
+      "type": "answer",
+      "text": "用汉字镜的 rmb_cap 规则算法，不接大模型：输入 1234.56 稳定返回「壹仟贰佰叁拾肆元伍角陆分」，同一输入永远同一结果，可复现、可审计。端点  HTTP 402 账单，付款后带 payment-proof 重放即可。适合财务/开票 Agent 在生成发票前校验金额大写；只做确定性转换，不"
+    },
+    {
+      "t": "22-30s",
+      "type": "cta",
+      "text": "想要能直接被调用的版本？搜「汉字镜·中文文本精修」，端点 https://api.liuwangcun.com/api/hanjing，按次付费、未付款返回 402。评论区扣「1」发你接入方式。"
+    }
+  ],
+  "publishNote": {
+    "title": "发票金额转中文大写，怎么保证一字不差？",
+    "tags": [
+      "#AI工具",
+      "#Agent",
+      "#干货",
+      "#按次付费",
+      "#确定性工具"
+    ],
+    "aiDisclosure": "含 AI 生成内容",
+    "platformFit": [
+      "视频号",
+      "小红书",
+      "抖音",
+      "B站",
+      "快手"
+    ],
+    "compliance": "不碰政策话题；规则辅助声明已在答案页；无绝对化用语"
+  }
+}
