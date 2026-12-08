@@ -1,0 +1,13 @@
+{
+  "id": "voice-mcp-x402-20261208",
+  "name": "灵音·MCP+x402按决策付费模块(漏斗三管全通)",
+  "kind": "工具",
+  "disclosure": "full",
+  "discoveredAt": "2026-12-08T08:48:36.495Z",
+  "ability": "owner问半通没通全搞通。纯加法独立模块,server.py仅加2行注册,存量端点零改(O11)。两根管子:POST /mcp(JSON-RPC2.0四方法+5工具,Agent免费试用)与POST /voice/decide(无凭证402+x402账单头base主网USDC¥0.29,带X-PAYMENT真验付后履约)。一手打假:公共x402.org/facilitator实测只支持base-sepolia测试网,base主网exact返回500无facilitator——…",
+  "status": "2026-12-08落盘·漏斗三管全通·x402主网验付真通·端到端他证·真钱口径本人未收过钱不变",
+  "invoke": {
+    "hint": "MCP streamable-http · initialize → tools/list → tools/call",
+    "machinePay": "x402 USDC on Base · 免费试用每次调用"
+  }
+}
