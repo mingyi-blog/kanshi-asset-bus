@@ -1,0 +1,42 @@
+{
+  "asset": "invoice-risk",
+  "name": "发票风险点检测",
+  "duration": "30s",
+  "hookIsRealQuestion": true,
+  "segments": [
+    {
+      "t": "0-3s",
+      "type": "hook",
+      "text": "发票抬头、税号错配，报销前怎么自动查出来？"
+    },
+    {
+      "t": "3-22s",
+      "type": "answer",
+      "text": "用发票风险点检测，把发票/报销/付款条款正文 POST 给 https://api.liuwangcun.com/api/invoice-risk，规则引擎会标出 8 类风险点（抬头税号缺失、发票类型错配、税率异常、备注要求缺失等）并给出等级与证据。¥2.00/次，未付款返回 HTTP 402 账单"
+    },
+    {
+      "t": "22-30s",
+      "type": "cta",
+      "text": "想要能直接被调用的版本？搜「发票风险点检测」，端点 https://api.liuwangcun.com/api/invoice-risk，按次付费、未付款返回 402。评论区扣「1」发你接入方式。"
+    }
+  ],
+  "publishNote": {
+    "title": "发票抬头、税号错配，报销前怎么自动查出来？",
+    "tags": [
+      "#AI工具",
+      "#Agent",
+      "#干货",
+      "#按次付费",
+      "#确定性工具"
+    ],
+    "aiDisclosure": "含 AI 生成内容",
+    "platformFit": [
+      "视频号",
+      "小红书",
+      "抖音",
+      "B站",
+      "快手"
+    ],
+    "compliance": "不碰政策话题；规则辅助声明已在答案页；无绝对化用语"
+  }
+}
