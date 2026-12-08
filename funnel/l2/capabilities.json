@@ -1,0 +1,201 @@
+{
+  "spec": "kanshi-capabilities/v1",
+  "generatedAt": "2026-12-08T09:24:48.469Z",
+  "service": "灵音 · 实时语音合规决策引擎",
+  "trustSignals": {
+    "auth": "L0 免费试用无需 key；生产走 x402 按决策付费，鉴权简洁",
+    "schema": "9 工具均有 JSON Schema，inputSchema 明确 required 字段",
+    "reliability": "纯规则零权重 / 确定性输出 / 合规硬闸 BLOCKED / 线上 200 实测",
+    "costModel": "按决策不按分钟——与时长解耦，成本可比且透明",
+    "compliance": "政策禁区与诊疗主张强制 BLOCKED；不做规避监管工具"
+  },
+  "tools": [
+    {
+      "name": "voice_compliance_guard",
+      "description": "合规硬闸：政策禁区/诊疗主张 BLOCKED，明确拒绝→STOP，其余 PASS。免费试用，无需音频无需 key。",
+      "schema": {
+        "type": "object",
+        "properties": {
+          "note": "见线上 tools/list"
+        },
+        "required": [
+          "text"
+        ]
+      },
+      "call": {
+        "transport": "MCP JSON-RPC 2.0",
+        "endpoint": "https://a2fd9b7d1b56413d5.app.workbuddy.host//mcp?sharecode=CHDIEULOBO"
+      }
+    },
+    {
+      "name": "voice_session_policy",
+      "description": "按场景返回话术策略配置（客服/直播/理疗养护）。",
+      "schema": {
+        "type": "object",
+        "properties": {
+          "note": "见线上 tools/list"
+        },
+        "required": []
+      },
+      "call": {
+        "transport": "MCP JSON-RPC 2.0",
+        "endpoint": "https://a2fd9b7d1b56413d5.app.workbuddy.host//mcp?sharecode=CHDIEULOBO"
+      }
+    },
+    {
+      "name": "voice_text_turn",
+      "description": "纯文本话轮决策：判停+打断检测，零权重规则，无需音频。按决策付费端点见 /voice/decide。",
+      "schema": {
+        "type": "object",
+        "properties": {
+          "note": "见线上 tools/list"
+        },
+        "required": [
+          "text"
+        ]
+      },
+      "call": {
+        "transport": "MCP JSON-RPC 2.0",
+        "endpoint": "https://a2fd9b7d1b56413d5.app.workbuddy.host//mcp?sharecode=CHDIEULOBO"
+      }
+    },
+    {
+      "name": "voice_intent_route",
+      "description": "意图路由：把一句话分到 停/问答预约/闲聊/转人工/拒答 五类。",
+      "schema": {
+        "type": "object",
+        "properties": {
+          "note": "见线上 tools/list"
+        },
+        "required": [
+          "text"
+        ]
+      },
+      "call": {
+        "transport": "MCP JSON-RPC 2.0",
+        "endpoint": "https://a2fd9b7d1b56413d5.app.workbuddy.host//mcp?sharecode=CHDIEULOBO"
+      }
+    },
+    {
+      "name": "voice_engine_route",
+      "description": "接入指引：返回真人网页、MCP、付费决策端点与自建包地址。",
+      "schema": {
+        "type": "object",
+        "properties": {},
+        "required": []
+      },
+      "call": {
+        "transport": "MCP JSON-RPC 2.0",
+        "endpoint": "https://a2fd9b7d1b56413d5.app.workbuddy.host//mcp?sharecode=CHDIEULOBO"
+      }
+    },
+    {
+      "name": "script_compliance_lint",
+      "description": "话术剧本合规体检：整段话术逐句扫政策禁区/诊疗主张/拒绝词，返回风险句清单+建议。话术上线前预检，纯规则零权重。",
+      "schema": {
+        "type": "object",
+        "properties": {
+          "note": "见线上 tools/list"
+        },
+        "required": [
+          "script"
+        ]
+      },
+      "call": {
+        "transport": "MCP JSON-RPC 2.0",
+        "endpoint": "https://a2fd9b7d1b56413d5.app.workbuddy.host//mcp?sharecode=CHDIEULOBO"
+      }
+    },
+    {
+      "name": "cn_turn_signal",
+      "description": "中文话轮信号识别：判断一句用户话是 附和/打断/结束/提问/新话题，供 Agent 决定继续说还是让位。纯中文规则，无需模型。",
+      "schema": {
+        "type": "object",
+        "properties": {
+          "note": "见线上 tools/list"
+        },
+        "required": [
+          "text"
+        ]
+      },
+      "call": {
+        "transport": "MCP JSON-RPC 2.0",
+        "endpoint": "https://a2fd9b7d1b56413d5.app.workbuddy.host//mcp?sharecode=CHDIEULOBO"
+      }
+    },
+    {
+      "name": "decision_cost_compare",
+      "description": "成本对照决策：给定月通话分钟数，对照竞品按分钟计费与咱按决策计费的成本，帮 Agent/买家选型。透明口径，标注不可直接横比。",
+      "schema": {
+        "type": "object",
+        "properties": {
+          "note": "见线上 tools/list"
+        },
+        "required": [
+          "minutes_per_month"
+        ]
+      },
+      "call": {
+        "transport": "MCP JSON-RPC 2.0",
+        "endpoint": "https://a2fd9b7d1b56413d5.app.workbuddy.host//mcp?sharecode=CHDIEULOBO"
+      }
+    },
+    {
+      "name": "voice_scene_match",
+      "description": "场景匹配决策：输入业务描述，推荐话轮策略与合规严格档，返回匹配的场景配置。",
+      "schema": {
+        "type": "object",
+        "properties": {
+          "note": "见线上 tools/list"
+        },
+        "required": [
+          "description"
+        ]
+      },
+      "call": {
+        "transport": "MCP JSON-RPC 2.0",
+        "endpoint": "https://a2fd9b7d1b56413d5.app.workbuddy.host//mcp?sharecode=CHDIEULOBO"
+      }
+    }
+  ],
+  "costComparison": {
+    "note": "口径：竞品按分钟，咱按决策；不同维度不可直接横比，仅作选型参考",
+    "competitors": [
+      {
+        "name": "Retell",
+        "basis": "per minute",
+        "rate": "$0.055 infra + LLM + voice（头条$0.07-0.31）"
+      },
+      {
+        "name": "Vapi",
+        "basis": "per minute",
+        "rate": "$0.05 hosting + STT/LLM/voice 另算"
+      },
+      {
+        "name": "Bland",
+        "basis": "per minute",
+        "rate": "$0.14/min 全含"
+      },
+      {
+        "name": "ElevenLabs",
+        "basis": "per minute",
+        "rate": "$0.08/min + LLM 另算"
+      },
+      {
+        "name": "真人实时辅助(TalkPilot/Nomi)",
+        "basis": "per seat/month",
+        "rate": "$32-129/席/月"
+      }
+    ],
+    "lingyin": {
+      "basis": "per decision",
+      "rate": "¥0.29-0.69/次决策（L0 免费试用）",
+      "endpoint": "/voice/decide"
+    }
+  },
+  "source": {
+    "tools": "mcp_x402.py TOOLS（真源解析）",
+    "assetIndex": "136 项"
+  },
+  "honesty": "可被发现≠被选中≠付费；能力清单是信任信号，不是成交保证"
+}
