@@ -1,0 +1,35 @@
+name: 灵音漏斗每日监控
+
+# 每天 UTC 01:00（北京时间 09:00）探测 L1-L5 管道健康，报告提交回仓库 monitor-logs/。
+# 某通道真走通后，按 generate-report.py 的探测项复制即可如法炮制。
+on:
+  schedule:
+    - cron: '0 1 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: 探测端点并生成报告
+        run: |
+          mkdir -p monitor-logs
+          DAY=$(date -u +%Y%m%d)
+          python3 .github/workflows/generate-report.py > "monitor-logs/monitor-$DAY.json"
+          cat "monitor-logs/monitor-$DAY.json"
+      - name: 提交报告
+        run: |
+          git config user.name "kanshi-monitor[bot]"
+          git config user.email "monitor@kanshi.local"
+          git add monitor-logs/
+          if git diff --staged --quiet; then echo "无变化，跳过提交"; else
+            git commit -m "monitor: 每日管道健康 $(date -u +%Y%m%d)"
+            git push
+          fi
