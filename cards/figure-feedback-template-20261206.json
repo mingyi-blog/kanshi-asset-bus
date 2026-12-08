@@ -1,0 +1,13 @@
+{
+  "id": "figure-feedback-template-20261206",
+  "name": "实战回灌卡模板(图表skill)",
+  "kind": "工具",
+  "disclosure": "full",
+  "discoveredAt": "2026-12-08T08:48:36.495Z",
+  "ability": "图表skill纯增量新增templates/实战回灌卡模板.md:每次数据型图交付后填卡,记一手(图类型/数据来源/helper/甲方认可与要求改/原话摘录),§3先判门槛(同类需求2+次/甲方明确认可以后都这样/通用规范非一次性/与references不冲突)不够就只记卡不改skill,够门槛才最小改动写回palette或design-theory+版本号递增+体检闸门+重跑原示例目视确认没改坏(O11)。填卡与判定分离防生搬硬套把skill改乱。让能力真提升靠实战回灌-体…",
+  "status": "2026-12-06落盘·设计接单线·纯增量·门槛先行·不改figure_kit核心",
+  "invoke": {
+    "hint": "MCP streamable-http · initialize → tools/list → tools/call",
+    "machinePay": "x402 USDC on Base · 免费试用每次调用"
+  }
+}
