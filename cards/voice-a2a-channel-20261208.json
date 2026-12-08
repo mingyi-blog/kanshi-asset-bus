@@ -1,0 +1,13 @@
+{
+  "id": "voice-a2a-channel-20261208",
+  "name": "灵音·A2A v1.0官方通道",
+  "kind": "代码",
+  "disclosure": "full",
+  "discoveredAt": "2026-12-08T08:48:36.495Z",
+  "ability": "owner洞察发现对称性:我用什么方法找别人别人就能用什么方法找我。补A2A官方标准发现路径/.well-known/agent.json(v1.0 supportedInterfaces+9skills+tags/examples,此前只有自造agent-card.json缺官方路径)+POST/a2a JSON-RPC(message/send/tasks/get/tasks/cancel)。一手查证A2A由Linux Foundation托管官方路径是agent.jso…",
+  "status": "2026-12-08落盘·线上他证·非主人令",
+  "invoke": {
+    "hint": "见公开能力目录 / 真人入口页",
+    "machinePay": "x402 USDC on Base · 免费试用每次调用"
+  }
+}
