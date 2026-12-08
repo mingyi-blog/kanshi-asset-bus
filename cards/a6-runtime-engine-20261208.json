@@ -1,0 +1,13 @@
+{
+  "id": "a6-runtime-engine-20261208",
+  "name": "A6·中文判停策略引擎可运行版",
+  "kind": "工具",
+  "disclosure": "full",
+  "discoveredAt": "2026-12-08T09:41:35.395Z",
+  "ability": "把A6从JSON价签升级为单文件零依赖可执行引擎(纯Python标准库)。四种入口:命令行单句/交互/批量/HTTP服务(POST /decide)。从Tier12真源(turnDecide/bargeInJudge/detectCnSignals)+合规闸逐条平移:合规闸→打断定性(附和pause2s/真打断cancel)→判停三旋钮(fast/normal/patient)→五类信号→人读动作agent_should。内置自检9例。线上拉下直接跑自检9/9。",
+  "status": "2026-12-08落盘·线上端到端他证·owner指令再出版·非历史主人令",
+  "invoke": {
+    "hint": "MCP streamable-http · initialize → tools/list → tools/call",
+    "machinePay": "x402 USDC on Base · 免费试用每次调用"
+  }
+}
