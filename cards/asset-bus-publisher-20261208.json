@@ -1,0 +1,13 @@
+{
+  "id": "asset-bus-publisher-20261208",
+  "name": "全资产发现总线·GitHub Pages发布器",
+  "kind": "代码",
+  "disclosure": "full",
+  "discoveredAt": "2026-12-08T08:57:59.874Z",
+  "ability": "复用publish_catalog_page.py的PAT正门模式(保险库自取不打印/幂等sha更新)，新建独立仓库mingyi-blog/kanshi-asset-bus，139文件全推(139/139·0失败)，Pages开启。修真实的Pages坑:点开头目录.well-known不被serve→补根路径ard.json单文件推送。端到端线上全200。地址https://mingyi-blog.github.io/kanshi-asset-bus/。",
+  "status": "2026-12-08落盘·端到端他证·非主人令",
+  "invoke": {
+    "hint": "见公开能力目录 / 真人入口页",
+    "machinePay": "x402 USDC on Base · 免费试用每次调用"
+  }
+}
