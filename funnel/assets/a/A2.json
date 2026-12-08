@@ -1,0 +1,39 @@
+{
+  "id": "a2-realtime-circuit-breaker",
+  "name": "违规话术实时熔断决策器",
+  "price": "按决策 ¥0.39",
+  "kind": "MCP工具扩展",
+  "line": "渠成/API网关",
+  "generatedAt": "2026-12-08T09:24:48.469Z",
+  "baseTool": "voice_compliance_guard",
+  "logic": [
+    "输入逐话轮文本 → 命中行业禁语库 → 判 BLOCKED",
+    "命中否定词(不需要/别打了) → 判 STOP",
+    "其余 → PASS",
+    "熔断动作：停止当前话术推荐 + 返回合规替代说法"
+  ],
+  "industries": {
+    "金融": [
+      "保本",
+      "稳赚",
+      "无风险",
+      "包过审批"
+    ],
+    "保险": [
+      "理赔一定赔",
+      "收益保证"
+    ],
+    "教育": [
+      "包过",
+      "保分",
+      "内部指标"
+    ],
+    "理疗养护": [
+      "治愈",
+      "根治",
+      "疗效保证"
+    ]
+  },
+  "endpoint": "https://a2fd9b7d1b56413d5.app.workbuddy.host//mcp?sharecode=CHDIEULOBO",
+  "honesty": "熔断是护栏不是监管规避；命中即停，不留绕过路径"
+}
