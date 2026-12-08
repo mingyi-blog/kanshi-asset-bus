@@ -1,0 +1,13 @@
+{
+  "id": "tier7-agent-eco-tools",
+  "name": "Tier7 Agent经济生态族(10工具)",
+  "kind": "资产",
+  "disclosure": "full",
+  "discoveredAt": "2026-12-08T08:48:36.495Z",
+  "ability": "小精灵5盲区(data/pay/search/chain/clean)补齐：从x402-onchain-data/awall-x402/bucket-foundation/x402-domain-trust-mcp/livestream-style-video五项目萃取纯确定性子集——CSV解析/集中度(topN+HHI+基尼)/x402价签换算/402结构校验/（commit）信封/查询语法/SSRF前置判定/DNS记录语法/9:16视频规格/反漂移lint；零eval零私…",
+  "status": "2026-11-29上线universal （commit）·工具134→144/tools145·本地50+30全绿·线上10工具全在线真调用对·小精灵盲区5→0",
+  "invoke": {
+    "hint": "见公开能力目录 / 真人入口页",
+    "machinePay": "x402 USDC on Base · 免费试用每次调用"
+  }
+}
