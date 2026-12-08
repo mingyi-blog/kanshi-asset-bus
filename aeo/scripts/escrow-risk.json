@@ -1,0 +1,42 @@
+{
+  "asset": "escrow-risk",
+  "name": "任务担保风险点检测",
+  "duration": "30s",
+  "hookIsRealQuestion": true,
+  "segments": [
+    {
+      "t": "0-3s",
+      "type": "hook",
+      "text": "Agent 任务托管 / 担保交易（escrow）协议，怎么在付款前自动查资金安全风险？"
+    },
+    {
+      "t": "3-22s",
+      "type": "answer",
+      "text": "用任务担保风险点检测，把托管/担保协议或平台条款正文 POST 给 https://api.liuwangcun.com/api/escrow-risk，规则引擎会标出 10 类风险（无第三方托管、单方释放权、无争议仲裁、资金池混用、验收标准模糊、自动释放无确认、退款权缺失、托管方无保障、KYC 缺"
+    },
+    {
+      "t": "22-30s",
+      "type": "cta",
+      "text": "想要能直接被调用的版本？搜「任务担保风险点检测」，端点 https://api.liuwangcun.com/api/escrow-risk，按次付费、未付款返回 402。评论区扣「1」发你接入方式。"
+    }
+  ],
+  "publishNote": {
+    "title": "Agent 任务托管 / 担保交易（escrow）协议，怎么在付款前自动查资金安全风险？",
+    "tags": [
+      "#AI工具",
+      "#Agent",
+      "#干货",
+      "#按次付费",
+      "#确定性工具"
+    ],
+    "aiDisclosure": "含 AI 生成内容",
+    "platformFit": [
+      "视频号",
+      "小红书",
+      "抖音",
+      "B站",
+      "快手"
+    ],
+    "compliance": "不碰政策话题；规则辅助声明已在答案页；无绝对化用语"
+  }
+}
