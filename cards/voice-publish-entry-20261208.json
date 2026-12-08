@@ -1,0 +1,13 @@
+{
+  "id": "voice-publish-entry-20261208",
+  "name": "灵音·发布入口app.py+公网链接",
+  "kind": "工具",
+  "disclosure": "full",
+  "discoveredAt": "2026-12-08T08:48:36.495Z",
+  "ability": "owner要求发布成在线应用。发布脚本python探测跑python app.py但自启动时$PORT不在作用域,故app.py端口三来源兼容(命令行参数>PORT>默认8099),server.py同步改造。同目录运行读到/root/.cache/modelscope模型缓存与Tier12源码。发布为公开应用shareLink=https://（commit）.app.workbuddy.host/?sharecode=••••。端到端他证不只单点200:主页200/pri…",
+  "status": "2026-12-08已发布上线·公网三端全链路他证·verified=true·未碰真钱口径",
+  "invoke": {
+    "hint": "MCP streamable-http · initialize → tools/list → tools/call",
+    "machinePay": "x402 USDC on Base · 免费试用每次调用"
+  }
+}
