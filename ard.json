@@ -845,15 +845,21 @@
       "name": "监控·灵音漏斗每日管道健康诊断",
       "type": "application/json",
       "description": "本地完整监控:探测L1/L2/L3/L5端点+L4留痕聚合+口径对齐(local asset-index vs线上catalog),输出问题诊断。实跑口径136=136,唯一诊断=外部真实付费0。配GitHub Actions云端定时版(daily-monitor.yml+generate-report.py)每天北京09:00跑,手动触发success。"
+    },
+    {
+      "id": "https://mingyi-blog.github.io/kanshi-asset-bus/cards/a6-runtime-engine-20261208.json",
+      "name": "A6·中文判停策略引擎可运行版",
+      "type": "application/json",
+      "description": "把A6从JSON价签升级为单文件零依赖可执行引擎(纯Python标准库)。四种入口:命令行单句/交互/批量/HTTP服务(POST /decide)。从Tier12真源(turnDecide/bargeInJudge/detectCnSignals)+合规闸逐条平移:合规闸→打断定性(附和pause2s/真打断cancel)→判停三旋钮(fast/normal/patient)→五类信号→人读动作agent_should。内置自检9例。线上拉下直接跑自检9/9。"
     }
   ],
   "stats": {
-    "total": 139,
-    "publishedCards": 136,
-    "full": 50,
+    "total": 140,
+    "publishedCards": 137,
+    "full": 51,
     "metaOnly": 86,
     "hidden": 3
   },
-  "generatedAt": "2026-12-08T09:32:48.298Z",
+  "generatedAt": "2026-12-08T09:41:35.395Z",
   "honesty": "这是「可被发现」的基础设施，不是成交；真实付费用户数据以内部账本为准，总线不披露。"
 }
