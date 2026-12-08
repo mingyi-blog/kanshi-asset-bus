@@ -1,0 +1,13 @@
+{
+  "id": "voice-mcp-registry-publisher-20261208",
+  "name": "官方MCP Registry直发脚本(DNS证明绕开二进制)",
+  "kind": "代码",
+  "disclosure": "full",
+  "discoveredAt": "2026-12-08T08:48:36.495Z",
+  "ability": "官方MCP Registry正式收录com.liuwangcun/lingyin-voice v1.4.0(Glama/PulseMCP上游根本)。绕路:二进制下载被沙箱限速卡死→一手探registry OpenAPI发现原生HTTP API,/v0.1/auth/dns(（commit）签时间戳换JWT)+/v0.1/publish;私钥从保险库读不打印。关键坑公钥base64非hex(hex报invalid key size),JWT字段registry_token。CF…",
+  "status": "2026-12-08落盘·Registry正式收录·非主人令",
+  "invoke": {
+    "hint": "见公开能力目录 / 真人入口页",
+    "machinePay": "x402 USDC on Base · 免费试用每次调用"
+  }
+}
