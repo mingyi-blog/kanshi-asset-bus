@@ -1,0 +1,32 @@
+{
+  "spec": "kanshi-conversion-funnel/v1",
+  "generatedAt": "2026-12-08T09:24:48.469Z",
+  "stages": [
+    {
+      "stage": "L0 免费试用",
+      "status": "live",
+      "how": "网页开麦 + MCP tools/call 免费",
+      "endpoint": "https://a2fd9b7d1b56413d5.app.workbuddy.host/?sharecode=CHDIEULOBO"
+    },
+    {
+      "stage": "免费额度",
+      "status": "designed",
+      "how": "对标 avavox 送积分，额度用完进付费墙",
+      "note": "价签设计，非实收"
+    },
+    {
+      "stage": "付费墙",
+      "status": "live",
+      "how": "POST /voice/decide 无凭证返 402 + Payment-Required 头",
+      "endpoint": "https://a2fd9b7d1b56413d5.app.workbuddy.host//voice/decide"
+    },
+    {
+      "stage": "结算回执",
+      "status": "live(mocked)",
+      "how": "x402 verify→settle→X-PAYMENT-RESPONSE；无真 USDC 钱包，mock 验签",
+      "endpoint": "tests/test_settle.py 9/9"
+    }
+  ],
+  "priceDecision": "¥0.29/次（base 主网 USDC）",
+  "honesty": "管道全通≠有真实买家；外部付费用户仍 0；真成交需消费级入口+外部钱包"
+}
