@@ -1,0 +1,11 @@
+{
+  "spec": "kanshi-retention/v1",
+  "generatedAt": "2026-12-08T09:24:48.469Z",
+  "layers": {
+    "调用留痕": "telemetry.py record_decision() → decisions.jsonl（本地，不含个人信息）",
+    "渠道归因": "channel 字段（mcp/web/a2a/agent）聚合",
+    "复购钩子": "retention_report() 输出付费墙触达/结算计数；真实付费用户恒报0"
+  },
+  "status": "最小实现已建；运行时接入 voice-engine 需重新发布，本轮不动线上存量（O11）",
+  "honesty": "留痕≠成交；一个通道真走通后按此留痕结构如法炮制其余"
+}
