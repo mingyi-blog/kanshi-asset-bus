@@ -1,0 +1,13 @@
+{
+  "id": "skill-gate-web-20261206",
+  "name": "Skill体检闸门在线工具(FastAPI)",
+  "kind": "工具",
+  "disclosure": "full",
+  "discoveredAt": "2026-12-08T08:48:36.495Z",
+  "ability": "体检闸门的Web版,本地单端口http://localhost:8099零成本。端点GET/前端(极简大品牌质感三tab:粘贴文本/上传SKILL.md/一键示例) POST/api/scan-text /api/scan-file /api/scan-demo GET/api/health。Web与CLI动态import共用同一体检引擎(单一事实源不重复实现)。端到端他证:health OK/demo自证PASS(健康放行违规拦截)/上传自己skill=PASS_HEALT…",
+  "status": "2026-12-06落盘·本地在线工具·四端点端到端全过·真钱口径不变",
+  "invoke": {
+    "hint": "MCP streamable-http · initialize → tools/list → tools/call",
+    "machinePay": "x402 USDC on Base · 免费试用每次调用"
+  }
+}
