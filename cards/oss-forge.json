@@ -1,0 +1,13 @@
+{
+  "id": "oss-forge",
+  "name": "开源平替锻造器",
+  "kind": "资产",
+  "disclosure": "full",
+  "discoveredAt": "2026-12-08T08:48:36.495Z",
+  "ability": "万物计划51应用master台账(46真在线/5未部署)+场景匹配+数字资产方案；--stat/--list/--cat/--forge/--match/--asset，取其精华不clone整仓，零积分。同目录research-cards.json=开源项目拆解库(PocketPal AI首卡：拆穿标题党+端侧推理栈精华)",
+  "status": "2026-11-28深挖万物计划+PocketPal后新增",
+  "invoke": {
+    "hint": "见公开能力目录 / 真人入口页",
+    "machinePay": "x402 USDC on Base · 免费试用每次调用"
+  }
+}
